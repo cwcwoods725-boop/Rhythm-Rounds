@@ -4,6 +4,9 @@
 <description>Private audio briefings on arrhythmia literature.</description>
 <itunes:author>Rhythm Rounds</itunes:author><itunes:block>Yes</itunes:block><itunes:explicit>false</itunes:explicit>
 <itunes:category text="Science"/><itunes:image href="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/cover.png"/>
+<item><title>PFA 4: The new safety profile</title><description>Coronary spasm, haemolysis, silent cerebral lesions, device interactions, and practical protocols. Chapter 5.</description>
+<enclosure url="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/episodes/pfa-04-safety.mp3" length="262144" type="audio/mpeg"/><guid isPermaLink="false">pfa-04-safety.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 00:03:00 +0000</pubDate><itunes:duration>00:00:32</itunes:duration><itunes:episode>4</itunes:episode></item>
 <item><title>PFA 3: Controlling lesion formation</title><description>Dose structure, contact, imaging, stacking and overlap, and why real-time durability markers are still missing. Chapter 4.</description>
 <enclosure url="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/episodes/pfa-03-controlling-lesions.mp3" length="13483162" type="audio/mpeg"/><guid isPermaLink="false">pfa-03-controlling-lesions.mp3</guid>
 <pubDate>Mon, 14 Dec 2026 00:02:00 +0000</pubDate><itunes:duration>00:28:05</itunes:duration><itunes:episode>3</itunes:episode></item>
