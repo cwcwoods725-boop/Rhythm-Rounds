@@ -4,6 +4,12 @@
 <description>Private audio briefings on arrhythmia literature.</description>
 <itunes:author>Rhythm Rounds</itunes:author><itunes:block>Yes</itunes:block><itunes:explicit>false</itunes:explicit>
 <itunes:category text="Science"/><itunes:image href="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/cover.png"/>
+<item><title>PFA 6: Appendage closure and the future</title><description>Combining PFA with LAAC, new waveforms and catheters, ventricular PFA, and standardization. Chapters 7 and 8.</description>
+<enclosure url="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/episodes/pfa-06-laac-future.mp3" length="14780702" type="audio/mpeg"/><guid isPermaLink="false">pfa-06-laac-future.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 00:05:00 +0000</pubDate><itunes:duration>00:30:47</itunes:duration><itunes:episode>6</itunes:episode></item>
+<item><title>PFA 5: Paroxysmal and persistent AF</title><description>Randomized trials, persistent AF lesion sets, durability, blanking, AF burden and patient-reported outcomes. Chapter 6.</description>
+<enclosure url="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/episodes/pfa-05-paroxysmal-persistent-af.mp3" length="14447962" type="audio/mpeg"/><guid isPermaLink="false">pfa-05-paroxysmal-persistent-af.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 00:04:00 +0000</pubDate><itunes:duration>00:30:05</itunes:duration><itunes:episode>5</itunes:episode></item>
 <item><title>PFA 4: The new safety profile</title><description>Coronary spasm, haemolysis, silent cerebral lesions, device interactions, and practical protocols. Chapter 5.</description>
 <enclosure url="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/episodes/pfa-04-safety.mp3" length="262144" type="audio/mpeg"/><guid isPermaLink="false">pfa-04-safety.mp3</guid>
 <pubDate>Mon, 14 Dec 2026 00:03:00 +0000</pubDate><itunes:duration>00:00:32</itunes:duration><itunes:episode>4</itunes:episode></item>
