@@ -1,0 +1,86 @@
+{
+  "_about": "Backlog of series to produce. The daily producer takes the first item with status 'pending' or 'in_progress', makes up to 3 episodes per run, and updates this file. The Monday scan appends new items. status: pending | in_progress | done | skipped. Before starting an item, check whether a newer version of the same document exists (e.g. a 2026 update); if so, use the newer one and note it.",
+  "items": [
+    {
+      "id": "pfa-statement-2026",
+      "series": "PFA statement",
+      "topic": "Ablation",
+      "title": "2026 HRS/EHRA scientific statement on pulsed field ablation for cardiac arrhythmias",
+      "sources": ["doi:10.1016/j.hrthm.2026.02.006 (Heart Rhythm, PMID 41690439)", "Europace co-publication doi:10.1093/europace/euag080, PMC13303300 (PMID 41968953) - check whether it is the same document"],
+      "episodes_planned": 3,
+      "status": "pending"
+    },
+    {
+      "id": "cied-leads-2026",
+      "series": "Lead management",
+      "topic": "CIED",
+      "title": "2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on CIED lead management and extraction",
+      "sources": ["doi:10.1016/j.hrthm.2026.04.015 (Heart Rhythm, PMID 42034327; free full text at https://www.heartrhythmjournal.com/article/S1547-5271(26)02264-2/fulltext)"],
+      "episodes_planned": 5,
+      "status": "pending"
+    },
+    {
+      "id": "af-guideline-2023",
+      "series": "AF guideline",
+      "topic": "Atrial fibrillation",
+      "title": "2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation",
+      "sources": ["Circulation PMC11095842 (PMID 38033089)", "JACC PMC11104284 (PMID 38043043)", "Note where the 2024 ESC AF guideline differs if the text allows"],
+      "episodes_planned": 6,
+      "status": "pending"
+    },
+    {
+      "id": "af-ablation-consensus-2024",
+      "series": "AF ablation consensus",
+      "topic": "Ablation",
+      "title": "2024 EHRA/HRS/APHRS/LAHRS expert consensus statement on catheter and surgical ablation of atrial fibrillation",
+      "sources": ["doi:10.1016/j.hrthm.2024.03.017 (Heart Rhythm, PMID 38597857)", "Europace co-publication (open access) - find its PMC ID"],
+      "episodes_planned": 4,
+      "status": "pending"
+    },
+    {
+      "id": "cpp-guideline-2023",
+      "series": "Physiologic pacing",
+      "topic": "CIED",
+      "title": "2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation of heart failure",
+      "sources": ["PMC11062890 (PMID 37283271)"],
+      "episodes_planned": 3,
+      "status": "pending"
+    },
+    {
+      "id": "vt-ablation-consensus",
+      "series": "VT ablation consensus",
+      "topic": "VT",
+      "title": "HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias (2019; a 2026 update was scheduled for Sept/Oct 2026 - use it if published)",
+      "sources": ["2019: PMC8453449 (PMID 31085023), executive summary PMC8459311"],
+      "episodes_planned": 5,
+      "status": "pending"
+    },
+    {
+      "id": "va-scd-guidelines",
+      "series": "VA and SCD guidelines",
+      "topic": "VT",
+      "title": "Ventricular arrhythmias and prevention of sudden cardiac death: 2017 AHA/ACC/HRS guideline (latest US) with the 2022 ESC guideline (newest overall)",
+      "sources": ["2017 AHA/ACC/HRS: doi:10.1016/j.jacc.2017.10.054 (PMID 29097296)", "2022 ESC: doi:10.1093/eurheartj/ehac262 (PMID 36017572), open access", "Comparison review: doi:10.1016/j.jacep.2022.12.008 (PMID 37225314)", "Europace spotlight: PMC10228619"],
+      "episodes_planned": 5,
+      "status": "pending"
+    },
+    {
+      "id": "inherited-arrhythmia-syndromes",
+      "series": "Inherited arrhythmia syndromes",
+      "topic": "Arrhythmic syndromes",
+      "title": "Inherited primary arrhythmia syndromes: long QT, Brugada, CPVT, short QT, early repolarization, idiopathic VF, plus genetic testing",
+      "sources": ["Check first for a 2026 HRS scientific statement on genetic arrhythmias (scheduled Sept/Oct 2026) and use it if published", "2022 ESC VA/SCD guideline channelopathy sections (doi:10.1093/eurheartj/ehac262)", "2022 EHRA/HRS/APHRS/LAHRS consensus on genetic testing, PMC9435643 (PMID 35373836)", "2013 HRS/EHRA/APHRS inherited primary arrhythmia syndromes consensus (doi:10.1016/j.hrthm.2013.05.014) for the original HRS recommendations"],
+      "episodes_planned": 5,
+      "status": "pending"
+    },
+    {
+      "id": "aad-understudied-2026",
+      "series": "Antiarrhythmic drugs",
+      "topic": "Arrhythmic syndromes",
+      "title": "2026 HRS/PACES scientific statement on the use of antiarrhythmic drugs in understudied clinical scenarios",
+      "sources": ["doi:10.1016/j.hrthm.2026.07.012 (PMID 42695957); author manuscript at https://escholarship.org/uc/item/14p6p074"],
+      "episodes_planned": 2,
+      "status": "pending"
+    }
+  ]
+}
