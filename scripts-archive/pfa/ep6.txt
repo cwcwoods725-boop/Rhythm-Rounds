@@ -1,0 +1,142 @@
+# Episode 6: PFA plus appendage closure, and the future of pulsed field ablation
+A: Welcome back to Rhythm Rounds. I'm Ben.
+B: I'm Nora. This is the final episode of our pulsed field ablation series from the 2026 Europace supplement. Today we cover the last two chapters: combining PFA with left atrial appendage closure, and the future of PFA.
+A: Let's start with appendage closure. The bottom line from chapter seven: combining PFA with appendage closure is plausible and logistically attractive. One venous access, one transseptal puncture, one anaesthetic. But the randomized support comes from the thermal era, mainly the Option trial, and no trial shows the combination is better when the ablation half is done with PFA rather than RF or cryo.
+B: So the authors frame it as a pathway for selected patients, not routine care.
+A: Why is this question open at all? If the ablation works, why not just stop anticoagulation?
+B: Because stroke risk after ablation isn't only about AF coming back. It reflects age, comorbidities, atrial cardiomyopathy, endothelial dysfunction, inflammation, and embolic sources outside the appendage. That's why guidelines tie long-term anticoagulation to the stroke risk score, not to whether the ablation appeared successful.
+A: Let's walk through the trials that frame the decision. Option first.
+B: Sixteen hundred patients after catheter ablation, RF or cryo, with elevated stroke risk and relatively low bleeding risk, randomized to appendage closure or anticoagulation. At three years, non-procedural major or clinically relevant bleeding was eight and a half percent with closure versus eighteen percent with anticoagulation, a hazard ratio of about point four four. Death, stroke, or systemic embolism, five point three versus five point eight percent, non-inferior. Ischaemic stroke about one point two versus one point three. So the benefit was in bleeding, with similar protection against stroke.
+A: But no PFA.
+B: Right. The authors are careful: Option supports closure as an alternative to anticoagulation after ablation in selected patients, but it doesn't prove superiority on individual stroke endpoints, and it didn't use PFA.
+A: Combination.
+B: Two hundred and two patients undergoing combined ablation and plug-type occluder implantation, with contact-force RF. It compared doing the occlusion first versus the ablation first. Occlusion first won: event-free survival about eighty-four versus seventy-one percent, chronic peri-device leak five versus fifteen and a half percent, and less device thrombus. That challenges the habit of ablating first, but again, not PFA.
+A: Champion AF.
+B: About three thousand patients eligible for anticoagulation, not specifically after ablation, randomized to closure or a newer oral anticoagulant. Non-inferior for cardiovascular death, stroke, or embolism, with less non-procedural bleeding, about eleven versus nineteen percent, but a numerically higher stroke rate, about three point six versus two point five. It broadens the discussion of closure as an alternative to anticoagulants, but doesn't answer the ablation question.
+A: Closure AF is the cautionary tale.
+B: Eight hundred and eighty-eight older, high-risk patients, average age seventy-eight, high stroke and bleeding scores. Closure versus physician-directed best medical care. Closure was not non-inferior. Competing risks in frail patients may cancel the expected benefit.
+A: And then two trials going the other way: stopping anticoagulation.
+B: Ocean: twelve hundred and eighty-four patients at least a year after successful ablation, rivaroxaban versus aspirin. Stroke or embolism was not significantly reduced, point eight versus one point one percent, and major bleeding was higher with rivaroxaban, one point six versus point six percent. Alone AF: eight hundred and forty patients without documented recurrence after ablation, stopping versus continuing anticoagulation. The composite of stroke, embolism, and major bleeding was point three versus two point two percent at two years, favouring stopping, driven mostly by less bleeding. Ischaemic stroke was rare either way.
+A: How do you put those together?
+B: The authors' framing is useful. Ocean and Alone AF say some lower-risk, well-monitored patients after successful ablation may need neither lifelong anticoagulation nor closure. Closure AF says the frailest high-risk patients may not benefit from closure. So the combined procedure matters most in the middle: the ablation is clearly indicated, and long-term anticoagulation is genuinely a problem.
+A: They give a five-gate framework.
+B: Gate one: is ablation indicated at all? If not, no combined procedure. Gate two: is long-term stroke prevention needed? Low-risk patients generally don't need closure. Gate three: is long-term anticoagulation a real problem? Prior major or recurrent bleeding, a high bleeding risk you can't modify, intolerance, poor adherence, kidney issues, or a strong informed preference. If anticoagulation is well tolerated, closure adds less. Gate four: is the procedural risk acceptable? Favourable appendage anatomy, no thrombus, acceptable access, enough life expectancy, centre expertise. Gate five: combined or staged?
+A: When would you stage?
+B: When the appendage anatomy is uncertain, imaging is incomplete, swelling after ablation might throw off sizing, the centre is new to combined procedures, or you want to see how the rhythm and anticoagulation tolerance turn out before deciding.
+A: Technical points.
+B: Sequence is unresolved and device-specific. Most PFA operators ablate first, to move freely in the left atrium and avoid delivering PFA near a fresh device. Combination favoured occlusion first, but with RF and plug devices. The authors suggest ablating first when you need to treat the ridge or the left veins, and considering occlusion first when sealing and stability are the dominant concern and you won't need PFA near the device afterward.
+A: Oedema and sizing.
+B: PFA can swell atrial tissue acutely, so measurements after ablation may underestimate the true landing zone once swelling resolves. Measure before ablating when possible, use pre-procedural CT, avoid relying on one post-ablation measurement in borderline anatomy, and within the device instructions consider appropriate upsizing to avoid late leaks.
+A: Interesting contrast here, because chapter eight says something a bit different.
+B: Yes. The future chapter argues that thermal ablation causes significant swelling at the ridge between the appendage and the left veins, which can lead to device migration or later leaks, and that PFA causes less swelling and may be the preferred energy for combined procedures. So one chapter warns that PFA oedema can mislead sizing, and the other says PFA causes less oedema than thermal. Both can be true: less swelling than RF, but not none.
+A: Imaging and device interaction.
+B: TEE usually means general anaesthesia or deep sedation; Ice allows lighter anaesthesia in experienced centres. One well-placed transseptal puncture usually serves both the veins and the appendage. And visible arcing has been reported near implanted occluders, not only disc-type devices like Amulet but also plug designs like Watchman. So avoid delivering PFA in contact with or right next to any implanted occluder.
+A: Follow-up.
+B: Device-specific antithrombotic therapy, TEE or CT to check position, device thrombus, and leak, and rhythm surveillance, because closure doesn't treat AF.
+A: The reimbursement section is very European, but worth a minute.
+B: In the US, reimbursement for concomitant ablation and closure was introduced in 2024, and that has accelerated adoption. In Europe it's fragmented. Switzerland created a combined payment category in 2026. Germany and Italian private hospitals pay for only one procedure per admission, which discourages combining. France and England allow add-on payments. Spain and Italian public hospitals run on global budgets. And many countries restrict closure payment to patients who can't take anticoagulants, which excludes much of the Option population.
+A: Their research agenda.
+B: Report the ablation system, device type, imaging, sequence, device thrombus, leak, monitoring intensity, anticoagulation withdrawal protocol, and outcomes by sex. And compare PFA plus closure not only with ablation plus anticoagulation, but also with ablation plus structured anticoagulation withdrawal, and head to head against RF or cryo combined workflows.
+A: Let's turn to chapter eight, the future.
+B: Bottom line: PFA is likely to become the dominant ablation energy, but whether it fully replaces thermal energy is uncertain. The next phase depends on new waveforms, purpose-built catheters, mapping that does more than navigate, expansion beyond PVI and into the ventricle, and, above all, a common language so systems can be compared.
+A: Waveforms first, with some history.
+B: The first system used monophasic pulses, and the muscle contraction was so strong it needed general anaesthesia and paralytics. Switching to biphasic halfway through the Pefcat study made deep sedation possible. In pigs, monophasic pulses delivered on the T wave triggered ventricular fibrillation; biphasic didn't. Today almost all systems use short-microsecond biphasic square pulses.
+A: Nanosecond PFA.
+B: Transmural lesions in the atrium and veins in early human studies, including surgical approaches, and ventricular lesions in large animals. It acts on structures inside the cell and may cause less muscle contraction, which could widen sedation options. Challenges: much higher voltages, insulation, matching the generator to the tissue, uncertain bubble formation and durability. And a pulse of a few nanoseconds may behave very differently from one of several hundred.
+A: Sine waves.
+B: The Burst AF study, using coherent sine-burst electroporation, reported per-vein durability of about ninety-four percent, similar durability for posterior wall and CTI lesions, and about ninety-three percent arrhythmia-free at six months.
+A: And asymmetric pulses.
+B: A pilot study used biphasic pulses with a five-microsecond positive phase and three-microsecond negative phase. Ten patients, all veins isolated, no recurrences or complications at six months. Small, but it shows how much design space is left.
+A: Catheters.
+B: The form factors now range from small focal to large focal, regional, and single-shot. True single-shot, one application at one position, is still unmet. A catheter that changes shape between wide-area and focal modes would be a paradigm shift. Other ideas: shaping or shielding the field to reduce pain, muscle stimulation, and coronary spasm; conductive polymer electrodes; printed electronics; electrodes that sense and ablate at the same time; ultra-high-density electrograms plus temperature, impedance, contact, optical, even metabolic sensing; designs that don't need irrigation; AI to optimize delivery; robotic navigation; and reusable catheters for sustainability.
+A: Mapping.
+B: A lesion forms wherever the target tissue overlaps the volume above that system's lethal field threshold. So accurate catheter position and orientation are foundational. Expect better anatomy capture, predicted-field displays, Ice-based catheter rendering, PFA-specific contact indicators, and algorithms that read the shape and recovery of unipolar electrograms to predict reversible versus irreversible zones. And substrate-guided strategies: none has beaten antral PVI yet, but PFA's speed and safety lower the barrier to testing them.
+A: Beyond PVI in the atrium.
+B: Typical flutter via the CTI, with high acute block and efficiency. Peri-mitral flutter with mitral lines plus coronary sinus applications for epicardial connections. Roof and peri-mitral circuits, and scar-related atrial tachycardia. Tool classes are diverging: single-shot arrays for rapid antral coverage and redeployment to the posterior wall, and focal or large-footprint tools for completing lines and redo substrate work. Lattice-based platforms have enabled reversible electroporation mapping: sub-lethal pulses that temporarily block conduction to find critical sites in re-entrant atrial tachycardias. Early experience shows feasibility with moderate sensitivity. Hybrid RF and PFA toggling is a pragmatic bridge for depth-limited segments, but its role should shrink as PFA tools mature.
+A: The ventricle. I know this is close to home for a lot of listeners.
+B: Why it's appealing: ventricular myocardium is thicker, often scarred or fatty, with intramural or epicardial circuits RF struggles to reach. PFA promises deeper scar penetration with less collateral injury. The caveat: acute electrogram loss, non-capture, and non-inducibility may all reflect stunning, so our traditional VT endpoints, and waiting periods, may be unreliable.
+A: Animal data.
+B: In pigs with healed infarcts, PFA made more homogeneous, deeper, and more often transmural lesions than RF, extending through collagen and fat toward the epicardium while sparing vessels and nerves. Depths up to about eight and a half millimetres through infarct and RF scar. Timing delivery to the QRS eliminated the ventricular arrhythmias sometimes provoked by ungated delivery. Repeated applications reached six to nine millimetres, and bipolar configurations made transmural lesions over fourteen millimetres without obvious thermal injury.
+A: Clinical data, platform by platform.
+B: Focal PFA through contact-force catheters for PVCs: eighty-five percent acute and chronic success, with irritative ventricular firing in fifty-five percent, and remapping suggesting some lesions had a reversible component. A two-centre series of PVCs and scar VT: eighty-four percent acute success, PVC suppression eighty-one percent at three months, but only fifty-two percent of scar VT patients free of recurrence. And three patients had transient conduction block from current leaking at proximal shaft electrodes, a reminder that catheter design, not just waveform, determines safety.
+A: Then VCAS.
+B: A high-voltage focal system designed for scar VT, first in human, twenty-six patients. Ninety-two percent acute success, about eighty-two percent free of VT, VF, or ICD shock at six months, and VT burden down ninety-eight percent. In patients mapped from both endocardium and epicardium, endocardial-only PFA achieved transmural homogenization in all of them.
+A: Large-footprint focal catheters.
+B: An early feasibility study of eighteen patients: seventy-eight percent free of ventricular arrhythmia at three months, but coronary spasm in most patients with epicardial delivery, all resolved with nitrates. The Avaar registry, a hundred and twenty-six patients: eighty-four percent acute success, seventy-two percent arrhythmia-free at about five and a half months, but six percent major complications, including thromboembolic events and one VF episode from an insulation breach, plus minor events like ST changes, haemolysis, mechanical left bundle branch block, and chordal injury.
+A: And non-ischaemic cardiomyopathy remains the hardest case.
+B: Trabeculation, variable wall thickness, intramural substrate. And again, reversible electroporation may become a functional VT mapping tool: terminate the VT at a suspected isthmus with a sub-lethal pulse, then ablate.
+A: New patient groups.
+B: The logic is risk and benefit: a lower-risk procedure shifts the balance for groups we used to steer away from ablation. Asymptomatic AF, more than a third of patients, with similar outcomes to symptomatic AF, where early rhythm control helped even without symptoms, hazard ratio about point seven six. The elderly, seventy-five and over, where PFA efficacy seems preserved and complications are fewer. Patients with many comorbidities. Patients with structural atrial disease and long-standing persistent AF, where PFA may penetrate scarred atrium better. And concomitant appendage occlusion.
+A: Knowledge gaps.
+B: No uniform definition of dose, protocols validated only for PVI, an undefined dose-response for transmurality. No way yet to tell failure from incomplete ablation versus recovery from reversible injury, and no universal optimal waiting period. Unclear balance of immediate versus delayed cell death, the effect of repeated PFA at redo, and whether PFA scar architecture relates to later organized atrial tachycardias. No quantitative haemolysis threshold for kidney injury; free haemoglobin typically peaks around thirty to sixty milligrams per decilitre after AF ablation. Mechanisms of delayed coronary events. Under-studied device patients. And innovation outpacing biological validation, with many waveforms undisclosed.
+A: And the common-language section, which I think is the most important part of the chapter.
+B: Standardization is hard because pulse recipes are proprietary and vary in amplitude, width from nanoseconds to milliseconds, number, frequency, and polarity, and catheter architectures change the field distribution. Unlike RF, where power and duration are universal, PFA has no unified dose metric.
+A: The three common mistakes.
+B: One: treating acute isolation or bipolar signal loss as a durable lesion. It's often stunning, so acute success is systematically overestimated. The more informative unipolar markers are loss of the terminal S wave, unipolar voltage of point four millivolts or less, prominent ST elevation, and how those evolve over time. Two: assuming PFA is PFA, pooling results across fundamentally different systems. Three: assuming PFA is completely non-thermal or independent of contact, which leads to under-reporting of bubbles, temperature, and thromboembolic mechanisms.
+A: And the proposed vocabulary.
+B: A PFA profile is a system's disclosable pulse parameters. A PFA application is one complete delivery of all programmed pulse trains at one catheter position. And catheters are classed by footprint: focal, four millimetres or less; large-tip focal, four to twelve; regional, over twelve. Journals now ask for minimum disclosure: pulse amplitude, monopolar or bipolar, duty cycle, and total energy, plus protocol-mandated remapping for new devices.
+A: And comparing systems?
+B: Currently impossible head to head. Waveforms are secret and tied to catheters, and acute endpoints are unreliable. The proposed path: disclose waveform and energy data, build better durability surrogates, then run long-term head-to-head trials with remapping, safety measures like haemolysis, spasm, thrombus, stroke, and malignant arrhythmia, and outcomes from biomarkers and imaging to patient-reported outcomes and recurrence.
+A: Last word from chapter eight.
+B: Education. PFA mechanisms and platform-specific practice need to be built into EP training.
+A: Before we wrap up the series, let's do one practical segment on each half of today's episode. Start with appendage closure. Nora, three patients.
+B: Patient one: sixty-eight, symptomatic paroxysmal AF, stroke risk score of three, on apixaban with no problems, no bleeding history. Ablation is indicated. Does this patient need closure at the same time?
+A: Based on the gates, probably not.
+B: Right. Gate three fails: anticoagulation isn't a problem for this patient. Option did show less bleeding with closure in a population like this, so it's a reasonable discussion, but the chapter's framing would put this patient in the ablation-plus-anticoagulation group, with the newer data on stopping anticoagulation after successful ablation as a future conversation if they stay in rhythm and their risk is lower.
+A: Patient two.
+B: Seventy-four, persistent AF, prior major gastrointestinal bleed on anticoagulation, stroke risk score of five, good appendage anatomy on CT, otherwise fit. Ablation indicated for symptoms.
+A: That's the textbook combined-procedure patient.
+B: All five gates pass. The decisions are sequence and sizing. If the plan includes the ridge or left veins, ablate first, to avoid delivering PFA next to a fresh device. Measure the appendage before ablating, use the pre-procedural CT, and be wary of a single post-ablation measurement if anatomy is borderline. And keep PFA applications away from the implanted device afterwards.
+A: Patient three.
+B: Eighty-four, frail, multiple comorbidities, high stroke and bleeding risk, recurrent falls, limited life expectancy.
+A: Closure AF is the warning here.
+B: Yes. In that trial's older, high-risk population, closure wasn't non-inferior to best medical care, because competing risks overwhelmed the benefit. This patient may not be a candidate for ablation or closure, and the decision is about overall goals of care.
+A: Now let's talk about the stopping-anticoagulation trials, because I think they'll change clinic conversations.
+B: Ocean and Alone AF both enrolled carefully selected patients without documented recurrence after ablation, mostly at lower risk, with protocolized rhythm monitoring. In that setting, continuing anticoagulation added bleeding without clear stroke reduction. The chapter is careful: those results shouldn't be extended to patients with high stroke risk scores, limited monitoring, ongoing AF, or substantial atrial cardiomyopathy. Guidelines still tie anticoagulation to the risk score, not rhythm status.
+A: So the honest message to a patient is?
+B: Something like: after a successful ablation, in some lower-risk people with good monitoring, stopping blood thinners may be reasonable, and that's an evolving area. For higher-risk people, the guidelines still recommend continuing them, or considering appendage closure if blood thinners are a problem.
+A: And for a program, reimbursement shapes all of this.
+B: In the US, combined ablation and closure has been reimbursed since 2024, which removes one barrier. What remains is building the workflow: imaging, sizing protocols, sequencing, follow-up TEE or CT, and coordination between EP and structural teams.
+A: Now the future half. If you're a program leader, what do you do with chapter eight?
+B: Four things. First, when evaluating new platforms, ask for the data the authors say should be standard: pulse amplitude, monopolar or bipolar, duty cycle, total energy, and protocol-mandated remapping results. If a vendor can't provide remapping data, that's informative.
+A: Second.
+B: Plan for the ventricle. The VCAS results, ninety-two percent acute success and eighty-two percent free of VT, VF, or shocks at six months in scar VT, are early but striking. If you run a VT program, think now about which platform, what imaging and mapping integration, how you'll handle coronary proximity for epicardial work, and how you'll define success when acute non-inducibility may reflect stunning.
+A: Third.
+B: Build your own outcomes database with consistent definitions: platform, application counts, Ice and mapping use, redo findings, AF burden where you have continuous monitoring, and complications like spasm and haemolysis. The field's biggest weakness right now is non-comparable data. A program that measures well can learn faster than the literature.
+A: And fourth.
+B: Education. The authors end on it, and I think it's right. Fellows and staff need to understand the stunned rim, field-versus-voltage, and platform differences, because RF intuitions can mislead. That includes nurses and anaesthesia teams, who manage vagal reactions, nitroglycerin protocols, hydration, and device programming.
+A: Let me add one about patient selection. The new-patient-groups section suggests the indication may broaden: asymptomatic AF, older patients, higher-risk patients.
+B: Yes, and that has capacity implications. If PFA lowers procedural risk enough to shift the balance for those groups, demand rises. Shorter procedures help, but referral volumes could outpace lab capacity. That's a planning conversation for any heart and vascular service line.
+A: And reversible electroporation mapping is the idea I'd watch most closely.
+B: Agreed. Being able to test a site with a sub-lethal pulse, see the tachycardia terminate, and then ablate, is a genuinely new capability, in atrial tachycardia now and potentially in VT. If it matures, it could change how we map.
+A: One more rapid-fire round before the series recap, numbers from today's two chapters. Option trial bleeding.
+B: Eight and a half percent with closure versus eighteen with anticoagulation, with similar rates of death, stroke, or embolism.
+A: Combination trial, occlusion first versus ablation first.
+B: Event-free survival about eighty-four versus seventy-one percent, and peri-device leak five versus fifteen and a half percent.
+A: Closure AF population.
+B: Average age seventy-eight, high stroke and bleeding scores, and closure was not non-inferior to best medical care.
+A: Alone AF.
+B: Stopping anticoagulation after successful ablation: composite of stroke, embolism, and major bleeding point three versus two point two percent at two years.
+A: Bench distance for arcing near an occluder.
+B: Zero to one millimetre; none at about three millimetres. Not a clinical threshold.
+A: US reimbursement for combined procedures.
+B: Introduced in 2024.
+A: VCAS in scar VT.
+B: Twenty-six patients, ninety-two percent acute success, about eighty-two percent free of VT, VF, or shocks at six months, burden down ninety-eight percent.
+A: Avaar registry.
+B: A hundred and twenty-six patients, eighty-four percent acute success, seventy-two percent arrhythmia-free at about five and a half months, six percent major complications.
+A: Burst AF sine-wave durability.
+B: About ninety-four percent of veins durable.
+A: Proposed catheter footprint classes.
+B: Focal four millimetres or less, large-tip focal four to twelve, regional over twelve.
+A: And the unipolar threshold suggested as a marker of durable lesion.
+B: About point four millivolts or less, along with loss of the terminal S wave and prominent ST elevation.
+A: Let's recap the whole series in a minute.
+B: One: PFA kills by overwhelming a cell's ability to recover from field-induced pores. The field in tissue, not generator voltage, is the dose, and thresholds are waveform-specific.
+A: Two: every lesion has a dead core and a stunned rim, which is why acute block overstates success and why remapping and burden endpoints matter.
+B: Three: myocardium is preferentially, not selectively, ablated. Nerves, vessels, red cells, and the conduction system can all be affected depending on dose and distance.
+A: Four: the safety profile has shifted. Fistula and stenosis are essentially gone; coronary spasm, haemolysis, silent cerebral lesions, and device interactions take their place, and each has a practical prevention strategy.
+B: Five: PVI durability is PFA's clearest advantage. Beyond the veins, appendage closure, and the ventricle, the promise is real but the evidence is early.
+A: And six: platforms are not interchangeable. Ask which system a number came from.
+B: Thanks for listening to this series of Rhythm Rounds.
+A: See you next time.

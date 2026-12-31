@@ -1,0 +1,141 @@
+# Episode 3: Controlling lesion formation when the usual signs fail
+A: Welcome back to Rhythm Rounds. I'm Ben.
+B: I'm Nora. Episode three of our pulsed field ablation series, from the 2026 Europace supplement. Today is chapter four: controlling PFA efficacy during the procedure.
+A: And this is the chapter that speaks most directly to what happens at the table. The question the authors pose is blunt: if you can't directly measure whether you made a permanent lesion, what can you actually control, and how should that shape what you do?
+B: Let's set up the problem first, because it builds on everything in the first two episodes. In RF, the tissue starts dying right away around the tip, and you have a whole set of surrogates you trust: the impedance drop, the electrogram shrinking, the temperature, the contact force, the ablation index.
+A: And in PFA, the stunned rim breaks all of them.
+B: Exactly. The field creates a dead core and a surrounding zone of reversible electroporation, where cells go electrically silent and then recover. So acute conduction block, or an electrogram that disappears, doesn't necessarily mean permanent injury. It might just mean the membranes are temporarily leaky.
+A: And on top of that, the cell death itself keeps evolving after you stop. Calcium overload, metabolic failure, regulated death pathways, all unfolding over hours.
+B: So the authors say plainly: we currently have no validated marker during the procedure that tells reversible from irreversible electroporation, or that predicts which lesions will last.
+A: Let's start with how a PFA dose is actually built, because the vocabulary matters.
+B: Think of it as nested units. The smallest unit is a single biphasic square pulse: a positive half and a negative half, with a tiny gap between them, the interphase delay. Then there's a gap before the next pulse, the interpulse delay. A run of those pulses is fired between one pair of electrodes.
+A: And on a multi-electrode catheter, only one pair fires at a time.
+B: Right, so the generator cycles through a set sequence of electrode pairs. That sequence is the vector. One complete cycle through the vector is a packet. Usually one packet is delivered per heartbeat, or at a fixed rate of roughly every five hundred milliseconds, which is a legacy of early systems that timed delivery to a paced rhythm. A string of packets is one application.
+A: And then the workflow decides how many applications go where.
+B: For example, the pentaspline catheter's protocol is eight applications per pulmonary vein, but only two at each spot along the posterior wall, which is thinner.
+A: Now, what makes a lesion deeper? Walk us through the physics.
+B: Depth is mainly driven by two things: how strong the field is, and how long the membrane stays above its critical voltage in total. Pulse width and pulse number tune those. The gaps between pulses and packets matter only if they change the total length of the application.
+A: Pulse width first.
+B: Lesion size goes up with pulse width, but on a logarithmic curve, so each doubling adds less. Anything from about three hundred and fifty nanoseconds to a hundred microseconds can make a cardiac lesion in animals. Very short pulses, around or below the membrane charging time of half a microsecond to two microseconds, give more uniform and predictable lesions and less muscle twitching. But they're less efficient per pulse.
+A: So to make up for that, you either raise the amplitude or add pulses.
+B: And here's a really useful engineering point. Joule heating, the heat from current flowing through tissue, rises with the square of the amplitude, but only linearly with the number of pulses and their duration. So if you want a bigger lesion, adding pulses is a more heat-efficient strategy than turning up the voltage, as long as you stay within the limits for muscle stimulation and bubbles.
+A: And spacing?
+B: Spreading packets out lets heat dissipate between them and lowers peak temperature, at the cost of a longer application. Delivering the same number of pulses over a longer period also seems to keep pores open longer, which modestly enlarges the lesion. Interestingly, when the total application time is held constant, the interphase and interpulse delays didn't change lesion size in experiments.
+A: Then the idea of saturation, which I think explains why more isn't always better.
+B: Early pulses open pores, and porated tissue conducts better. So later pulses preferentially flow through that already-porated tissue and actually push the effective field a bit deeper. That's good. But eventually the conductivity stops changing, and additional pulses just keep hitting the same tissue without reaching new tissue. The lesion stops growing.
+A: But there's a nuance in favour of repetition.
+B: Yes. Repeated exposure can convert the reversible rim into permanent lesion, even at the same field strength. Pores get bigger, more numerous, and last longer, and cells that would have recovered after one application don't recover after several. So stacking can turn stunned tissue into dead tissue.
+A: Now contact, which is where a lot of RF habits don't translate.
+B: In RF, contact force directly increases heating, so it correlates strongly with lesion depth. In PFA, what matters is whether the local field exceeds threshold, so the electrical parameters dominate. But contact still matters, for two reasons.
+A: Stability and distance.
+B: If the catheter moves, the field moves with it, and part of your target may fall below the lethal threshold. And just a few millimetres of gap shifts the whole field distribution into the blood pool, which shrinks your lesion. Worse, current flowing into blood instead of tissue increases bubble formation and haemolysis. So some minimum contact is needed for both efficacy and safety.
+A: How do PFA systems sense contact?
+B: Mostly through impedance. Heart tissue conducts current less easily than blood, so the catheter can send tiny low-voltage test signals between its electrodes and see which ones are touching tissue. It mostly senses the tissue right at the electrode surface. It works best in bipolar setups, because in monopolar the noise from current travelling through the body swamps the signal, though you can sense in bipolar mode even when you ablate in monopolar mode.
+A: Absolute values vary.
+B: They vary with location, fibrosis, oedema, and haematocrit, so comparing to the blood pool reading is more reliable. One study found that an impedance rise of more than ten percent predicted adequate contact with the pentaspline catheter, and using that threshold prospectively reduced gaps around the veins. A very large rise may mean the catheter is wedged too deep in the vein, and a slight pull-back helps.
+A: Does more force make deeper lesions?
+B: For small focal tips, mostly yes, but modestly. One study quoted about a hundredth of a millimetre of extra depth per gram of force with a four-millimetre tip. Part of the mechanism is simple compression: pushing harder moves deeper tissue into a fixed field. For baskets and large arrays it's different. Force is spread over a big area, so the total force reading doesn't tell you much about whether each electrode is in contact. And too much force with small or sharp electrodes risks perforation.
+A: Their summary on force?
+B: Use it to guide position and keep apposition. It matters less than in RF.
+A: Now imaging. How are people actually guiding these cases?
+B: A 2025 EHRA survey of a hundred and sixty centres found about half used fluoroscopy alone for PVI. The over-the-wire catheters, the pentaspline Farawave, Medtronic's PulseSelect, and Abbott's balloon-in-basket Volt, lend themselves to fluoroscopy. Others, like Varipulse and the Sphere nine lattice-tip catheter, require 3D mapping.
+A: Fluoroscopic contact cues for the pentaspline?
+B: A slight squeeze of the splines in the basket shape, and a slight backflip of the petals in the flower shape. Fluoroscopy works for the roof, posterior wall, cavotricuspid isthmus, and SVC. But durability has been disappointing at the mitral isthmus, coronary sinus, and appendage with that catheter. And of course fluoroscopy shows no tissue and carries radiation.
+A: Intracardiac echo.
+B: It directly shows whether the catheter is touching tissue. With the pentaspline catheter, Ice reduced arrhythmia recurrence and reconnection. It didn't shorten procedures or reduce the number of applications. It's less used in Europe for cost and reimbursement reasons.
+A: And 3D mapping.
+B: The main point is tracking where each application landed, so lesions overlap without gaps. Several platforms are now fully integrated: the navigational pentaspline in Boston Scientific's Opal system, the lattice-tip in Affera, Varipulse in Carto, and Volt in EnSite. The Faraview software in Opal displays an estimated field footprint on the anatomy, and those tags correlated well with chronic low-voltage areas. There's also AI-assisted Ice that builds a 3D shell of the left atrium from two-dimensional echo clips, enabling procedures with essentially no fluoroscopy, and it cut mapping and fluoroscopy time in one comparison.
+A: Now the dosing principles. I think this is the most practical part.
+B: The authors put it this way: acute electrogram suppression is necessary but not sufficient. The goal is to convert enough of the target from reversible to irreversible injury, continuously around the antrum.
+A: And two problems at once: gaps and depth.
+B: Overlap solves gaps. Rotating the pentaspline catheter between applications closes the gaps between splines, and extra applications at the carina make sure lesions there are confluent. Stacking solves depth. Repeated applications at the same spot deepen lesions, roughly linearly at first and then plateauing. Monopolar delivery may reach deeper than bipolar.
+A: And the olive strategy.
+B: Two extra applications per vein with the pentaspline in a small, olive-shaped configuration pushed into the ostium, so eight becomes ten. In four hundred patients, among those who came back for a redo, any reconnected vein was found in about fourteen percent with the olive strategy versus forty-five percent with the conventional approach. Since an extra application costs only a few minutes, the authors argue you should prioritize durability over shaving time.
+A: There's a lovely figure about interactions between voltage, applications, and force.
+B: Three findings. At low voltage, extra applications add little depth. At high voltage, they add a lot. Why? Because high voltage creates a bigger reversible rim, so there's more stunned tissue to convert with the second application. Second, with a single application, high contact force, thirty-five to forty-five grams, made deeper lesions than low force, five to fifteen grams. But with four applications, force mattered much less. So repetition can partly compensate for imperfect contact. Third, these interactions mean simple single-variable predictions don't work.
+A: Which leads to the uncomfortable conclusion about titration.
+B: You can't really titrate energy in PFA the way you do in RF. Pushing voltage or pulse train length increases heating, bubbles, electrochemistry, and arcing. So manufacturers fix voltage, pulse width, pulse number, and spacing for each catheter, validated for that geometry. In RF you adjust power, temperature, duration, and irrigation, guided by lesion indices. In PFA, the authors say, giving more energy isn't a meaningful clinical concept. Your real levers are application count, catheter position and orientation, overlap and rotation, and contact.
+A: And the absence of real-time feedback.
+B: In a pig study targeting specific depths, the usual markers, electrogram attenuation, impedance drop, and electrode temperature, showed little or no correlation with lesion size. But an index combining contact force and pulse count predicted depth well.
+A: Let's talk about what electrograms do after PFA, because people are trying to use them.
+B: Three changes appear quickly: the amplitude drops on bipolar and unipolar signals, the unipolar signal develops marked ST elevation, and the maximum slope of the signal, how fast it changes, falls. All of this happens faster than after RF, mostly within two minutes.
+A: And then recovery.
+B: In the ventricle, the ST elevation drifts back toward baseline over about thirty minutes, while amplitude and slope recover partly. The periphery of the lesion, the reversible zone, recovers faster than the core. After RF, by contrast, the changes are confined to the core and don't show much recovery.
+A: And the atrial data are especially interesting.
+B: In the atrium, transmural PFA lesions barely changed their bipolar signal for ten minutes, while non-transmural lesions recovered quickly, plateauing at about three and a half minutes. ST recovery on unipolar signals was also earlier and steeper in non-transmural lesions. RF lesions showed no recovery phase either way.
+A: So in principle, watching for early recovery could flag a weak lesion.
+B: In principle. But the cut-offs needed about five minutes of watching in the atrium and thirty in the ventricle, at a fixed site, and the border zone gives intermediate signals that are hard to call.
+A: And clinically the gap between acute and durable is stark.
+B: All current PFA devices have shown delayed recovery in humans, and dose-finding studies had to optimize waveforms to cut reconnection. Even with optimized settings, the Manifest redo study found durable isolation of all veins in only forty-five percent of patients who came back. And remember, redo cohorts are enriched for failure.
+A: One clever twist: reversible PFA as a diagnostic tool.
+B: Yes. If you deliver a sub-lethal pulse at a suspected critical isthmus during a tachycardia, and the tachycardia terminates or slows, you've confirmed the site before committing to an irreversible lesion. It's a functional mapping tool.
+A: The chapter has a table of all the emerging approaches. Let's run through them quickly.
+B: Electrogram recovery dynamics: preclinical with early clinical data, limited by needing minutes of recording at fixed sites. Impedance change during and after delivery: preclinical, system-dependent, no standard thresholds. Contact force: correlation with depth shown only for small focal monopolar tips. Composite indices combining force, voltage, pulse count, and orientation: preclinical, mostly from monopolar systems, not validated clinically. AI electrogram analysis, such as CathVision's PFA analyzer: early, needs prospective validation. Ice tissue brightening: observational, no standard criteria. Optical birefringence imaging, MedLumics' AblaView, which detects microstructural damage in fibres: preclinical, needs dedicated hardware. Catheter tagging on the 3D map: clinical, but it's purely positional. And field-footprint tagging like Faraview: promising correlation with chronic lesion size, but system-specific and needs outside validation.
+A: And the bottom line of that table, in the authors' words, is that no current approach has been universally validated to predict chronic durability during the procedure across platforms.
+B: Emerging directions to close the chapter. One company, Adagio, pre-freezes tissue with an ultra-low-temperature catheter to focus the field, aiming to reduce muscle and phrenic capture and bubbles. Sequential RF then PFA for depth has given inconsistent results. Repeating PFA, what they call PF plus PF, seems to enlarge lesions without adding heat.
+A: And the next frontier.
+B: The ventricle, where you need deep, durable lesions while protecting the conduction system, myocardial function, and the coronary arteries. And smarter tools: lesion indices, smart tags, real-time feedback.
+A: Before we recap, let's turn chapter four into a mental checklist for a PVI case. Nora, walk me through it the way you'd teach a fellow.
+B: Step one, before any energy: make sure the catheter is where you think it is. Coaxial with the vein, at the antrum, not wedged deep. With the pentaspline, that's the gentle squeeze of the splines or the slight backflip of the petals on fluoroscopy, and ideally confirmation on Ice or a proximity indicator on the map. If you have impedance-based contact, a rise of more than about ten percent over the blood pool was the number in one study. A very large jump may mean you're too deep, so back off slightly.
+A: Step two.
+B: Deliver the protocolized dose, and don't shortcut it because the signal disappeared on the first application. Remember, early signal loss includes the stunned rim. The repetition and rotation in the protocol are there to convert stunned tissue into dead tissue and to close gaps between splines.
+A: Step three.
+B: Pay attention to the places where durability is known to be weaker: the carina, the anterior ridge, and wherever contact was questionable. The olive strategy is one formalized version of that, adding two applications per vein in a smaller configuration, and it cut reconnection substantially in one large single-centre experience. Whether you adopt it or not, the principle is the same: extra dose where durability is weak, rather than less dose to save a few minutes.
+A: Step four.
+B: Don't rely on a waiting period or adenosine to prove durability the way you might after RF. The stunning effect makes acute checks less meaningful. Acute isolation is required, but it isn't proof.
+A: And step five.
+B: Keep track of your total application count. That matters for haemolysis, which we'll cover in the safety episode, and it's one reason to avoid redundant overlapping applications that don't serve a purpose.
+A: Now let's do the same for lines, because that's where most of the frustration lives.
+B: For the posterior wall, the pentaspline data are reasonable. For the mitral isthmus, coronary sinus, and appendage, durability with PVI catheters has been poor. So a practical approach from this chapter and the AF chapter: use mapping to place and document lesions, prove block with pacing manoeuvres rather than just electrogram loss, and plan adjuncts for the mitral isthmus, such as coronary sinus ablation or vein of Marshall ethanol, if the anatomy looks unfavourable. And consider tools designed for focal or linear work, including dual-energy catheters, where the remapping data for lines have been much better.
+A: Let me push on the electrogram data, because I think operators will want to use it. Is there a practical way to use recovery dynamics today?
+B: In a limited way. The chapter showed that in the atrium, non-transmural lesions recover their bipolar signal within a few minutes, while transmural lesions don't change for ten. So if you return to a spot after a few minutes and the signal is coming back, that's a warning sign. But nobody has validated a cut-off you can use routinely, and it costs time at each site. Tools that automate this, like AI-based unipolar analysis, may make it practical.
+A: The unipolar markers came up in the future chapter too.
+B: Yes. Loss of the terminal S wave, unipolar voltage at or below about point four millivolts, prominent ST elevation, and how those evolve over time. Those seem more informative than bipolar disappearance. Again, promising, not yet standard.
+A: What about contact force on systems that have it?
+B: Use it to make sure you're in contact and stable, especially with a focal catheter on a beating heart. Don't treat higher force as a dial for a deeper lesion the way you might with RF. In the experimental data, force mattered most with a single application and less with repeated ones, so repetition can partly compensate for imperfect contact. And with small or sharp tips, excessive force raises perforation risk.
+A: Let's talk about program decisions. Does this chapter argue for Ice?
+B: It does. With the pentaspline, Ice reduced reconnection and recurrence. It didn't make cases faster or cut application counts, so the value is in quality rather than efficiency. In the US, Ice is common already. The case for it gets stronger as you move beyond PVI.
+A: And for 3D mapping integration?
+B: Also yes, especially beyond PVI. Knowing exactly where each application landed is the only way to ensure overlap without gaps. And platforms that display an estimated field footprint have shown good correlation with chronic lesion size, though that's platform-specific. The chapter is fair, though: about half of European centres still do PVI with fluoroscopy alone, mostly for cost reasons, and no randomized trial has shown mapping improves outcomes for PVI alone.
+A: What about the idea of combining energies?
+B: The data on sequential RF then PFA at the same spot are inconsistent. Repeated PFA seems to deepen lesions without adding heat. Dual-energy catheters, which can switch between RF and PFA, have produced strong line durability, but with different combinations of energy, so it's hard to know what's doing the work. For now, it's a pragmatic tool for specific targets, not a standard strategy.
+A: And the pre-freezing idea from Adagio.
+B: Interesting concept: freeze the tissue first, which changes its electrical properties, so the field concentrates where you want it, with the goal of less muscle and phrenic capture and fewer bubbles. Early-stage.
+A: One more teaching point. The chapter says energy titration isn't a meaningful concept in PFA. How would you explain that to a fellow coming from RF?
+B: In RF, you control a dial: power, time, temperature, and you watch an index climb. In PFA, the manufacturer has already set the dial for that catheter, because turning it up creates heat, bubbles, and arcing. Your control is placement, contact, overlap, and repetition. So instead of asking how much energy should I give here, ask: am I in the right place, am I in contact, have I covered the target without gaps, and have I repeated enough to convert the rim?
+A: That's a good line.
+B: And the last teaching point is humility about acute success. Because acute block can lie, the most important feedback loop is remapping data, from your own redo cases, and from systematic remapping studies on your platform. Over time, that tells you whether your workflow is producing durable lesions.
+A: Let me add one about documentation. If you're building a program, track application counts per vein and per patient, whether Ice or mapping was used, and redo findings. It's the only way to learn what works on your platform.
+B: Agreed, and it feeds directly into the standardized reporting the future chapter asks for.
+A: One last point on monopolar versus bipolar for depth. Several of the experimental studies suggested monopolar vectors reach deeper. Does that matter clinically?
+B: It may for thick targets: the mitral isthmus, the ridge, the ventricle. But deeper fields also reach further toward structures you don't want to touch, like coronaries and the phrenic nerve, and they spread further toward devices. So it's a trade-off, not a free win. That's the recurring pattern with PFA: every lever that improves depth also extends the field's reach.
+A: Let's do a rapid-fire round of numbers worth remembering from this chapter. I'll say the topic, you give the number.
+B: Go.
+A: Pentaspline applications per pulmonary vein in the standard protocol.
+B: Eight. And two per position on the posterior wall.
+A: With the olive strategy.
+B: Ten per vein, and reconnection at redo fell from about forty-five percent of patients to about fourteen.
+A: Impedance rise that predicted adequate pentaspline contact in one study.
+B: More than ten percent above the blood pool.
+A: Extra lesion depth per gram of force with a four-millimetre focal tip.
+B: About a hundredth of a millimetre per gram. Small.
+A: Low versus high force in the interaction study.
+B: Five to fifteen grams versus thirty-five to forty-five, which mattered with one application and much less with four.
+A: Time for non-transmural atrial lesions to recover their bipolar signal.
+B: About three and a half minutes to plateau, while transmural lesions barely changed over ten.
+A: Durable isolation of all veins in Manifest redo.
+B: Forty-five percent of patients who came back for a redo.
+A: Share of European centres using fluoroscopy alone for PVI in the 2025 survey.
+B: About half.
+A: Pulse widths shown to make cardiac lesions in animals.
+B: From about three hundred and fifty nanoseconds to a hundred microseconds.
+A: And the membrane charging time range where pulses become more uniform and cause less muscle twitch.
+B: About half a microsecond to two microseconds.
+A: Let's recap episode three.
+B: One: in PFA, acute signal loss is necessary but not sufficient. The stunned rim means acute block can lie.
+A: Two: your real levers are application count, position and rotation, overlap, and contact. Energy titration, in the RF sense, mostly isn't available.
+B: Three: adding pulses or applications is a more heat-efficient way to deepen lesions than raising voltage, and repetition converts stunned tissue into permanent lesion, especially at high voltage.
+A: Four: contact still matters, for depth, for gaps, and for limiting haemolysis and bubbles, but force is a weaker predictor than in RF.
+B: And five: a validated real-time durability marker doesn't exist yet. Protocolized overlap, extra applications where durability is known to be weak, and good imaging are what we have.
+A: Next time, chapter five: the safety profile, and why coronary spasm, haemolysis, silent cerebral lesions, and device interactions have replaced the classic thermal complications.
+B: Thanks for listening to Rhythm Rounds.

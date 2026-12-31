@@ -1,0 +1,133 @@
+# Episode 2: Why myocardium dies first: tissue, nerves and the conduction system
+A: Welcome back to Rhythm Rounds. I'm Ben.
+B: I'm Nora. This is episode two of our pulsed field ablation series from the 2026 Europace supplement. Today is chapter three, on what PFA does to myocardium, to nerves, and to the conduction system.
+A: And the chapter opens with a vocabulary fight. When PFA first came out, everyone called it tissue selective. The authors argue we should retire that word.
+B: The better term, they say, is preferential myocardial ablation. It sounds like a small edit, but it changes how people think about safety. Selective implies PFA only hurts heart muscle and nothing else. Preferential means heart muscle dies first and at lower doses, but other tissues can still be affected if the dose is high enough or they're close enough. Wider safety margin than thermal energy, yes. Zero risk, no.
+A: So why does myocardium die first? The chapter gives three converging reasons.
+B: Reason one is biophysics, which we touched on last episode. Cardiomyocytes are big, often more than a hundred microns long, and with microsecond pulses bigger cells reach higher membrane voltages. They also have an extensive network of T-tubules, which are folds of the outer membrane that dive deep into the cell and connect to the calcium machinery. So when you porate a cardiomyocyte badly, you're not just damaging the outer wall, you're damaging an internal membrane network tied to calcium handling.
+A: One nuance. The orientation effect, cells along the field versus across it, matters much less with short biphasic pulses than with longer pulses.
+B: Right. And at the tissue level, normal atrial muscle is very cellular, with little insulating collagen, and the cells are electrically coupled through gap junctions into one connected network. So the field penetrates well. Compare that to a peripheral nerve, which is wrapped in layers of connective tissue and insulated by myelin, or a blood vessel, with layers of smooth muscle and elastic tissue. Those structures are physically shielded.
+A: Reason two is biology.
+B: When you compare cell types side by side under identical conditions in the lab, cardiomyocytes have lower lethal thresholds than smooth muscle cells and neurons. The chapter warns that some early comparisons pulled thresholds from different studies with different waveforms, which isn't valid, but the newer head-to-head studies hold up.
+A: And the mechanism they find most compelling is calcium.
+B: Cardiomyocytes keep about a ten-thousand-fold calcium gradient across their membrane, one of the steepest in the body. Punch holes in that membrane and calcium floods in, the mitochondria fail, ATP runs out, and the cell dies. Maizels and colleagues showed that if you sensitize stem-cell-derived heart cells to calcium, PFA kills them more efficiently.
+A: Reason three, and I think this one is underrated, is regeneration.
+B: Irreversible electroporation kills cells but leaves the scaffold behind: the extracellular matrix, collagen, small blood vessels. Most tissues can rebuild on that scaffold. Nerves recover function within weeks. Liver is replaced by normal liver cells within about three weeks with minimal scar. Skeletal muscle regenerates even after massive necrosis. The oesophagus heals in animal studies.
+A: But adult heart muscle doesn't regenerate.
+B: It heals with scar. So the same injury that heals in the oesophagus is permanent in the myocardium. That asymmetry is a big part of why PFA is so safe for the oesophagus and so effective on the atrium.
+A: Now the chapter gets practical about different substrates. Start with the bad news on extra-PV targets.
+B: When people used catheters designed for pulmonary vein isolation on other targets, durability on remapping was poor. Mitral isthmus block was durable in about five and a half percent. Left atrial appendage isolation in about four and a half percent. Coronary sinus isolation in about one percent.
+A: Those numbers are striking.
+B: They are, and we'll come back to them in the AF episode. Part of the problem is anatomy. The posterior mitral isthmus has two to four millimetres of compact muscle, but it can sit next to epicardial fat almost a centimetre deep.
+A: So what does scar do to the field?
+B: Here's the counterintuitive part. Computer models suggest dense fibrosis by itself barely changes the field distribution. What does change it is fat inside the scar. Fat has ten to twenty times lower conductivity than muscle.
+A: And fat attracts the field.
+B: It does, which sounds backwards. The field strength equals current density divided by conductivity, so where conductivity is low, the field goes up. The models show high-field hot spots along the sides of fat deposits and low-field cold spots where current enters and exits.
+A: And vessels?
+B: Blood conducts well, so a vessel acts like a sink, pulling current and lowering the field around it. That can leave myocytes right next to the vessel under-treated. The vessel wall itself has lower conductivity, so you can get peaks at the transition.
+A: Now the preclinical scar data, which I think will matter for VT people.
+B: In pig models of old myocardial infarction, lesion depth was essentially the same in the infarct border zone and in healthy myocardium, about five point nine versus five point seven millimetres, and the lethal threshold was similar. When you ablate over an old RF scar, PFA went seven point one millimetres deep versus three point nine for repeat RF. In heterogeneous scar, PFA was more transmural than RF, six point four versus five point four millimetres, killing myocytes that were hiding behind fat and fibrosis.
+A: And clinically?
+B: Early case series of focal PFA for scar-related VT show transmural homogenization that's hard to get with RF, including as bailout after failed RF.
+A: Combining energies?
+B: Sequential RF and PFA at the same spot gave mixed results for depth in healthy ventricle. The authors suggest scar might be a better target for that idea, but it's unproven.
+A: Now let's walk through how a PFA lesion forms over time, compared with RF. This is one of the most useful parts of the chapter.
+B: Acute phase, the first few hours. An RF lesion is visible immediately: a clear zone of coagulation with a haemorrhagic rim. A PFA lesion is essentially invisible at first. It becomes visible on TTC staining over two to four hours. On intracardiac echo, the lesion brightens over minutes and peaks at around an hour.
+A: Under the microscope?
+B: Contraction bands, oedema, condensed nuclei, swollen cells. Compared with RF there's less oedema, less haemorrhage, fewer red cells leaking out of vessels. And the border is extremely sharp, even under the electron microscope. Cells go from damaged to normal over a very short distance.
+A: Then the first day.
+B: Apoptosis shows up by about six hours and peaks at about twenty-four. Clinically, troponin and other injury markers peak within about three hours, and BNP peaks at about twenty-four hours. The authors suggest a PFA lesion needs at least a day to fully mature.
+A: Subacute, days to weeks.
+B: At forty-eight hours there's an abrupt loss of troponin staining at the lesion edge. At seven days you see lymphocytes, macrophages, and giant cells, and that fades. Calcium deposits are common, probably from cell debris. Inflammation is consistently milder than RF. RF lesions at two to four weeks have more necrosis, oedema, haemorrhage, and thrombus.
+A: And MRI looks different.
+B: RF lesions are bright on T1-weighted images because heat at fifty-five to sixty-five degrees oxidizes the iron in haemoglobin and myoglobin. PFA lesions show much less of that. RF lesions often have microvascular obstruction, a dark core on contrast imaging, because the vessels are plugged with red cells. PFA lesions usually show uniform late gadolinium enhancement.
+A: Chronic phase.
+B: By about three weeks a PFA lesion is mostly mature: a sharply bordered, uniform, full-thickness scar, with nerves and vessels preserved inside it, and inflammation mostly gone by thirty days. RF lesions at a month can still have islands of dead muscle and chronic inflammation, and they mature into more heterogeneous scars.
+A: Two clinical implications from that. First, pulmonary vein stenosis.
+B: RF scars contract, which is why RF inside a vein can cause stenosis. PFA preserves the matrix and causes less fibroblast proliferation, and it hasn't been associated with PV stenosis, even when delivered deep inside veins in animals. That's why some groups are now deliberately ablating the muscle sleeves inside the veins to improve durability. One caveat: we don't know whether that's safe in a patient who already has stenosis from prior thermal ablation.
+A: Second, the worry that stunned tissue will shrink the lesion over time.
+B: Remapping data with the pentaspline catheter showed that the low-voltage area did not shrink significantly up to three months. So at least at the vein, the stunning concern isn't borne out as lesion regression.
+A: And the blanking period.
+B: Guidelines shortened it from three months to eight weeks, and there's evidence that recurrences after the first month of thermal ablation already predict failure. With PFA's faster, less inflammatory lesion, the authors think there's a case for redefining blanking. We'll hear more in the AF episode.
+A: Let's move to part two of the chapter, nerves.
+B: A pulsed field can do two things to a nerve. It can stimulate it, which takes a relatively low field, or it can electroporate it, which takes a higher field, reversibly or irreversibly.
+A: And myelin matters.
+B: Myelin is an excellent insulator, so along the insulated stretches the nerve is protected. The vulnerable spots are the nodes of Ranvier, the small gaps in the myelin, where the field concentrates and sodium channels are densely packed. So both stimulation and poration start at the nodes.
+A: There's a neat point about field direction.
+B: A field running along a long nerve fibre induces more voltage, but takes longer to charge the membrane. For very short pulses, under about a hundred nanoseconds, a field across the fibre can actually be more effective. So waveform choice changes how nerves respond.
+A: Which fibres fire first?
+B: Myelinated fibres, the fast motor and pain fibres, have the lowest thresholds. That's why patients feel sharp pain and you see muscle contraction. The unmyelinated autonomic fibres need more and respond more slowly.
+A: And recovery.
+B: Reversible poration causes slowed conduction or temporary block that recovers in minutes to hours. More extensive disruption around several nodes can take days to weeks. Severe injury can cause the nerve fibre to degenerate. But here's the difference from thermal injury: the connective tissue tubes around the nerve fibres are preserved, and the supporting Schwann cells proliferate. So regeneration is possible. Heat destroys that scaffold.
+A: The phrenic nerve.
+B: The authors propose calling it phrenic nerve dysfunction rather than injury, because injury implies structural damage. Diaphragm twitching during right-sided vein applications is common and harmless. Temporary block does occur, and it recovers fast. In one study using nerve recordings, the signal recovered completely in fifty-three percent and partially in forty-seven percent within one to two minutes, with no change on fluoroscopy. That timing fits reversible electroporation.
+A: Compare that with thermal energy.
+B: With cryo, transient phrenic palsy is thought to be cold-induced conduction block, and recovery takes days to weeks. Permanent palsy with thermal energy runs about point three to one and a half percent depending on technology.
+A: And with PFA?
+B: Extremely rare. In the Manifest P F registry of one thousand five hundred and sixty-eight patients with the pentaspline catheter, one persistent case, about point zero six percent. In Manifest seventeen K, over seventeen thousand patients, no permanent palsy and point zero six percent transient. There are isolated case reports, including one with a circular catheter near the pericardiacophrenic bundle, and some mild nerve fibre changes in animals with a balloon-in-basket catheter. So rare, not impossible.
+A: Practical advice?
+B: Risk depends on cumulative local dose: field strength, overlapping applications, and the specific waveform. You cannot compare systems on voltage or distance. Be mindful of catheter position near the right veins and the SVC, and watch for acute changes.
+A: Now the autonomic nervous system, which I think is the most nuanced section.
+B: The authors insist on separating three things people lump together. One, the acute vagal reactions during delivery: bradycardia, asystole, AV block. Two, durable denervation of the heart's own nervous system, usually inferred from a higher resting heart rate and lower heart rate variability months later. Three, deliberate ablation of the ganglionated plexi, the nerve clusters in the fat pads around the atria, as a therapy.
+A: Start with acute vagal reactions, because they're very common.
+B: In a two-hundred-and-forty-patient study with the pentaspline catheter, defined as heart rate under forty, asystole over six seconds, AV block, or needing backup pacing, vagal reactions occurred in twenty-seven percent overall. Without any prophylaxis, sixty-two and a half percent. One third had asystole and almost a quarter needed pacing.
+A: And the fix.
+B: Glycopyrrolate, point two milligrams IV, cut the rate to seven and a half percent. Atropine, one milligram IV, cut it to eleven percent, but atropine caused more side effects, including drug-induced atrial fibrillation.
+A: And the order of veins matters.
+B: In an eighty-patient cohort, isolating the right superior pulmonary vein first lowered vagal responses to thirteen percent, and the need for backup pacing from thirty-five percent to eight percent, compared with starting on the left superior vein. The right-sided parasympathetic inputs seem to be where the reflex lives.
+A: And a cautionary case.
+B: More than forty-eight seconds of atrial asystole after a right superior vein application, despite atropine, with spontaneous recovery.
+A: What's the mechanism?
+B: Stimulation of the parasympathetic ganglia, possibly followed by temporary refractoriness, not permanent denervation. Supporting that: S one hundred, a marker of nerve injury in the blood, rises much less with PFA than with cryo, and it doesn't track with the vagal reactions. A small pilot study found no lasting change in autonomic tone thirty days after PFA.
+A: So durable denervation is minimal.
+B: The best evidence is the Advent autonomic sub-analysis, three hundred and seventy-nine patients, randomized. The thermal arms had larger increases in heart rate and larger drops in heart rate variability at six and twelve months than the PFA arm. Another study mapped the ganglionated plexi with high-frequency stimulation before and after PFA, and most were still functional afterwards.
+A: Why?
+B: Distance and thresholds. The plexi sit in epicardial fat. Delivering energy from the endocardium may not get a strong enough field out to them to exceed the neural threshold, even while killing the muscle in front of them. And nerves can regenerate.
+A: So the implication is that PFA-based PVI won't give you the bonus denervation that some people credit for part of thermal ablation's benefit.
+B: Right. If you want cardioneuroablation, for vagal AF or vasovagal syncope, you need a dedicated strategy. In pigs, endocardial PFA needed at least three sites and ten lesions across both atria to blunt the vagal response adequately. Epicardial PFA in an open-chest pig model reduced AF inducibility from a hundred percent to thirty-three percent. And a study called Neural AF, twenty-four patients during bypass surgery, showed about twenty percent prolongation of the atrial refractory period.
+A: And the flip side.
+B: Less durable denervation might actually be a good thing for patients who'd otherwise end up with an inappropriately fast resting heart rate. But that's an inference that needs testing.
+A: Bottom line for practice?
+B: Have backup pacing ready, consider glycopyrrolate, isolate the right superior vein first, and take extra care in patients with baseline nodal disease or anyone who might not tolerate atropine.
+A: Part three, the conduction system.
+B: The authors separate three things that look the same on ECG. One, vagal or stunning-related nodal block, which is common and reversible. Two, block from coronary spasm causing ischaemia during non-PV ablation, which is rare, potentially severe, and still unproven as a mechanism. Three, true irreversible ablation of conduction tissue.
+A: What's been reported?
+B: AV delay and transient AV block near the AV node during ablation for AV nodal reentry. The prolonged sinus pause after the right superior vein we mentioned. Sinus node dysfunction after PVI that resolved within six hours. And after cavotricuspid isthmus ablation, right bundle branch block plus left posterior fascicular block plus PR prolongation, resolving within twelve hours.
+A: And the canine His study is elegant.
+B: They delivered pulsed fields at the site of the maximal His potential. Every animal developed transient complete heart block, and recovery time scaled with voltage: about forty seconds at six hundred volts up to about four hundred and thirty-eight seconds at eighteen hundred volts. The HV interval didn't change, and histology showed no structural damage to the His bundle. That's graded, reversible impairment.
+A: Other models?
+B: Bipolar nanosecond delivery across the basal septum caused transient block below the His in all animals, and heavier dosing produced persistent right bundle branch block. Another study showed small Purkinje potentials disappearing while the His signal persisted, suggesting regional differences.
+A: Why would conduction tissue be relatively resistant?
+B: Three ideas. The dense fibrous sheath around the conduction system may act partly as insulation and distort the field. AV nodal cells are small, and smaller cells are less susceptible, so they may get reversible rather than irreversible injury. And oedema could explain block that outlasts reversible electroporation. Coronary spasm at the cavotricuspid isthmus is another proposed contributor.
+A: But it's not immune.
+B: No. In an animal study, monopolar focal PFA delivered directly at the AV junction produced permanent AV block. Delivered from the non-coronary cusp, it only caused transient delay. Distance governs the outcome, and PFA is a feasible way to ablate the AV node when you mean to.
+A: Practical summary for the conduction system?
+B: In routine PVI, expect functional vagal block and manage it. For cavotricuspid isthmus or septal targets, dose cautiously, pay attention to catheter position, and choose your energy source based on the substrate and your experience. The research the authors want is reversible electroporation mapping near the His and AV node, using sub-lethal pulses to test a site before committing.
+A: Before we recap, let's put chapter three to work with a few scenarios. Nora, scenario one. A redo patient, prior RF PVI years ago, now with reconnection and a lot of low voltage. What does this chapter tell you?
+B: A couple of things. First, scar isn't the barrier for PFA that it is for RF. The animal data show PFA penetrating old RF scar deeper than repeat RF does, about seven millimetres versus four. So a redo with PFA over previously ablated tissue is mechanistically reasonable. Second, it's fat, not fibrosis, that distorts the field most. So in a region where you know there's a lot of epicardial fat, like the posterior mitral isthmus, don't expect the same predictability as on a thin posterior wall.
+A: And if that patient had pulmonary vein stenosis from the prior RF?
+B: That's the one caution the chapter flags. PFA hasn't been associated with stenosis, and some groups are deliberately ablating inside the veins now. But we don't have data on delivering PFA into a vein that's already narrowed from thermal injury. So that's a place for care, and probably imaging before you plan.
+A: Scenario two. A patient with a history of significant vagal episodes and sinus node disease. What do you do differently?
+B: Three things straight from the chapter. Have backup pacing ready from the start. Consider glycopyrrolate prophylaxis, which in the study cut clinically relevant vagal reactions from about sixty percent to about seven and a half, with fewer side effects than atropine. And start with the right superior pulmonary vein, which seems to defuse the reflex for the rest of the case. I'd also be thoughtful about atropine in someone prone to atrial arrhythmias, because it was associated with drug-induced AF.
+A: Scenario three, which I find genuinely interesting. A patient with vagally mediated AF, who you hoped would get some bonus benefit from denervation during PVI.
+B: This chapter says don't count on it with PFA. The Advent sub-analysis showed less durable change in heart rate and heart rate variability with PFA than with thermal ablation, and the ganglionated plexi mostly survive endocardial PVI. If the clinical hypothesis really depends on ganglionated plexus ablation, you'd need a dedicated strategy, and the data say that's still investigational. The flip side is that some patients may be spared the persistent sinus tachycardia that occasionally follows thermal ablation.
+A: Scenario four, the phrenic nerve. You're working near the right superior vein and the SVC, and you see strong diaphragm capture on every application.
+B: Capture itself is expected and harmless; it's stimulation, not injury. What you watch for is a change: the diaphragm stops moving with applications, or moves less. If transient dysfunction occurs, the chapter's data suggest it usually recovers within one to two minutes. The practical move is to be mindful of catheter position, avoid stacking lots of applications right on the nerve's course, and watch closely. And remember the case reports: permanent palsy is rare, not impossible.
+A: Scenario five, cavotricuspid isthmus ablation with PFA, and the patient develops right bundle branch block and PR prolongation.
+B: The chapter describes exactly that: right bundle branch block, left posterior fascicular block, and PR prolongation after CTI PFA, all resolving within twelve hours. So it's most likely reversible. But at the CTI you also have to think about coronary spasm in the right coronary, which we'll cover next episode. If there's any ST change or haemodynamic change, treat it as possible ischaemia, not just a conduction effect.
+A: And scenario six: you intend to ablate near the AV node, say a septal pathway or slow pathway, with PFA.
+B: The chapter's message is that distance decides. Delivered directly at the AV junction, monopolar focal PFA can cause permanent block. From the non-coronary cusp, it only caused transient delay. The canine His study showed recovery times that scaled with voltage, from under a minute to over seven minutes. So conduction tissue is relatively resistant, but it's not protected. Until there are better human data, the authors suggest choosing the energy source based on the substrate and your experience, and they're interested in reversible electroporation as a test: a sub-lethal pulse to see what happens before committing.
+A: Let me ask a broader question. How should we talk about selectivity with patients?
+B: I'd avoid saying PFA only affects the heart. It's more accurate, and more defensible, to say PFA is much more likely to injure heart muscle than nearby structures, which is why oesophageal and phrenic complications have become so rare. But it's not zero, and certain effects, like coronary spasm, are new.
+A: And with colleagues who are still RF loyalists?
+B: The lesion biology argument is the strongest one. PFA lesions are sharply bordered, uniform, transmural, mature by about three weeks, preserve vessels and nerves, don't contract into stenosis, and penetrate scar. The honest counterpoint is that thin-walled PV lesions are where PFA's advantage is clearest; thick, fatty, or line-based targets are where we still need better tools.
+A: One last point from this chapter I don't want to lose: biomarkers.
+B: Troponin peaks within about three hours after PFA and BNP at about twenty-four. Troponin release is higher than with thermal ablation, which reflects more myocardium being killed, not necessarily more harm. So don't be alarmed by a big troponin after a PFA case, as long as the clinical picture is clean.
+A: Let's recap episode two.
+B: One: think preferential, not selective. Myocardium dies first because of its size and structure, its calcium biology, and its inability to regenerate, but other tissues can still be hit.
+A: Two: fat attracts the field, scar barely blocks it, and PFA penetrates infarct and old RF scar better than repeat RF.
+B: Three: PFA lesions form more slowly, are sharply bordered and uniform, and mature by about three weeks with less inflammation and no PV stenosis.
+A: Four: phrenic effects are mostly fast and reversible, vagal reactions are common but preventable, and durable autonomic denervation is minimal.
+B: And five: the conduction system is relatively resistant but not protected. Distance decides.
+A: Next time, chapter four: how you actually control lesion formation in the lab when the usual RF signs don't work.
+B: Thanks for listening to Rhythm Rounds.

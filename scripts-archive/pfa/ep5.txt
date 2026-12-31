@@ -1,0 +1,139 @@
+# Episode 5: PFA in paroxysmal and persistent AF, and how we measure success
+A: Welcome back to Rhythm Rounds. I'm Ben.
+B: I'm Nora. Episode five of our pulsed field ablation series, from the 2026 Europace supplement. Today is chapter six, on treating paroxysmal and persistent atrial fibrillation with PFA, and on how we measure outcomes.
+A: Let me give the bottom line up front. In paroxysmal AF, PFA matches thermal ablation on efficacy, roughly seventy-five to eighty-five percent free of arrhythmia at a year, and beats it on speed and safety, with major complications in roughly one to three percent. In persistent AF, it gets about sixty to seventy-five percent at a year. Pulmonary vein isolation is still the foundation, and whether adding more lesions helps is unproven.
+B: And the authors make a point I really like: PFA's success comes from more durable PVI, not from a fundamentally different target. So future gains will depend on what we do beyond the veins.
+A: Let's start with paroxysmal AF and the practical setup.
+B: Imaging before the case: with the big single-shot catheters, routine CT or MRI is optional and many centres skip it. You still need to exclude left atrial thrombus, by TEE, Ice, or CT, if the stroke risk score is one or more and the patient hasn't been continuously anticoagulated for three weeks. Anticoagulation is uninterrupted, or with the morning dose skipped and restarted that evening.
+A: Anaesthesia.
+B: Muscle stimulation usually means deep sedation or general anaesthesia. General anaesthesia is common in the US; deep sedation, run by a trained EP team, is common in much of Europe. A meta-analysis of over twelve thousand patients found no difference in recurrence between general anaesthesia and sedation for AF ablation in general.
+A: The workflow.
+B: Femoral access, transseptal puncture, then anatomy-guided PVI with a multi-electrode catheter, usually with rotations, under fluoroscopy alone or with Ice or 3D mapping. Anticholinergics or isolating the right superior vein first reduce vagal reactions. Many centres have dropped oesophageal temperature monitoring. In the Manifest redo study, using imaging or 3D mapping at the first procedure was associated with more durable PVI, though no randomized trial has shown that routine mapping improves outcomes.
+A: Now the randomized trials. Three of them.
+B: Advent, published in 2023. Three hundred and five patients, PFA versus RF or cryo. Freedom from the primary efficacy failure at a year: seventy-three point three percent with PFA versus seventy-one point three with thermal. Non-inferior. Safety events two point one versus one point three percent. Procedure time about a hundred and six versus a hundred and twenty-three minutes, though fluoroscopy time was a bit longer with PFA, about twenty-one versus fourteen minutes. And this was with operators relatively new to PFA.
+A: Single Shot Champion.
+B: Two hundred and ten patients, PFA versus cryoballoon, experienced operators, continuous monitoring with implantable loop recorders. About sixty-three percent versus forty-nine percent, non-inferior with a signal toward better efficacy. Remember, continuous monitoring catches much more, so the absolute numbers are lower. Safety about one versus two percent. Procedure time about fifty-five versus seventy-three minutes.
+A: And Beat Parox AF, published in 2026.
+B: Two hundred and ninety-two patients, pentaspline PFA versus focal RF done with the Close protocol in experienced centres. Seventy-seven point two versus seventy-seven point six percent. Essentially identical. Procedure time fifty-nine versus ninety-eight minutes. And a striking safety finding: after RF, eleven percent of patients developed PV stenosis, two of them more than seventy percent.
+A: The registries.
+B: Near-universal acute isolation, essentially no thermal complications, and roughly seventy to over eighty percent single-procedure success at mid-term, depending on how hard you look.
+A: And that's a recurring theme: the monitoring strategy changes the number.
+B: About sixty percent success with continuous monitoring versus seventy to eighty or more with intermittent checks. AF burden by loop recorder was similar between pentaspline PFA and cryo.
+A: Efficiency.
+B: Faster procedures, even for new users. No post-ablation waiting period is needed, because the stunning effect makes waiting meaningless for acute endpoints. Short learning curves. That all adds up to more cases per lab day.
+A: And the olive strategy again.
+B: Two extra applications per vein in a small olive-shaped configuration. Patients with any reconnected vein at redo: thirteen point six percent versus forty-five percent. Reconnected veins: four point six versus twenty point two percent.
+A: Let's move to persistent AF.
+B: Guidelines first. The 2024 ESC guidelines give ablation a class one recommendation for persistent AF that's resistant to or intolerant of drugs, two-a for selected patients with heart failure with reduced ejection fraction, and two-b as first-line therapy. Long-term anticoagulation still follows the stroke risk score, regardless of how the rhythm turns out.
+A: And the guidelines only endorse PVI.
+B: Right. Posterior wall isolation, lines, and mapping-guided strategies aren't recommended routinely, because benefit hasn't been shown. In practice, short-duration persistent AF, under six months, with mostly pulmonary vein triggers, gets PVI only. Long-standing AF, extensive low-voltage areas, or non-PV drivers may get posterior wall isolation and lines at some centres.
+A: The persistent AF studies.
+B: Sphere Per AF, 2024: four hundred and twenty patients randomized, lattice-tip dual-energy catheter versus RF. Seventy-three point eight versus sixty-five point eight percent, non-inferior. Safety about one point four versus one percent. Procedure time a hundred and one versus a hundred and twenty-six minutes. Advantage AF phase one: two hundred and sixty patients, single arm, pentaspline PVI plus posterior wall ablation, about seventy-three percent. Advantage AF phase two: two hundred and fifty-five patients, pentaspline plus the Farapoint linear catheter for the posterior wall and CTI, with loop recorders, about sixty-three and a half percent. And Avant Guard, 2026: three hundred and ten patients, first-line PVI plus posterior wall ablation versus antiarrhythmic drugs. About fifty-six versus thirty percent, superior for ablation.
+A: A caveat on those numbers.
+B: Those come from the paper's summary table, which is dense, so check them against the primary papers before quoting them in a talk. The overall picture is solid though.
+A: And a posterior wall series.
+B: Two hundred and fifteen patients, about two-thirds redo procedures. Acute posterior wall isolation in all, major complications under one percent, posterior wall durable in eighty-five percent at redo, but only fifty-three percent arrhythmia-free at a year, reflecting an advanced population.
+A: Now the weak spot: the mitral isthmus.
+B: With the pentaspline catheter, in one long-term persistent AF cohort, no patient had durable mitral isthmus block at redo. Most recurrences were peri-mitral flutter, and getting block often needed coronary sinus ablation or ethanol in the vein of Marshall. The lattice-tip dual-energy catheter, using combinations of RF and PFA, did much better on remapping: roof eighty-two percent, mitral isthmus sixty-eight percent, CTI eighty-seven percent. And acute line block is a poor surrogate because of stunning.
+A: The authors blame geometry, not electroporation.
+B: Yes, catheters built for the veins being used for lines. As the device ecosystem broadens, they expect better lines. And once you go beyond PVI, 3D mapping becomes essential: CT fusion, voltage maps, activation mapping and differential pacing to prove block. For unfavourable anatomy, plan epicardial or vein of Marshall adjuncts up front.
+A: What's coming?
+B: Several randomized trials of PVI-only versus PVI-plus with PFA, including the persistent AF cohort of the Beat AF trial.
+A: Now the durability section, which I think is the strongest argument for PFA.
+B: In first-in-human studies, per-vein durability was ninety percent or more with most PFA systems. The thermal benchmarks from systematic remapping were seventy-one percent for RF and seventy-nine for cryo. A meta-analysis found PFA about twenty percentage points better per vein. Per patient, all veins durably isolated: about eighty-two percent with PFA, fifty-four with RF, forty-nine with cryo.
+A: But real-world redo registries are lower.
+B: Manifest redo, four hundred and twenty-seven patients, and E U Poria, a hundred and forty-four, averaged about seventy-one percent per vein. But those are patients who came back because of recurrence, which enriches for failure. A propensity-matched comparison of eight hundred and seventy patients still favoured PFA: about eighty-one percent per vein, versus seventy-three for cryo and sixty-five for RF.
+A: Non-PV durability.
+B: Posterior wall durable in sixty-two and a half percent at redo in Advantage phase two, versus thirty-one percent with RF in the Capla trial. But with the pentaspline, appendage, coronary sinus, and mitral targets were durable in only about five, one, and five and a half percent at three months, despite high acute success. And using Ice to confirm contact substantially improved durability.
+A: Now the blanking period, which I think will change practice.
+B: Some background. After thermal ablation, early recurrences in the first three months happen in thirty to forty percent with intermittent monitoring, and about sixty percent with loop recorders. They used to be dismissed as inflammation. But timing matters a lot. Twelve-month freedom from late recurrence is about seventy to eighty percent if you have no early recurrence, fifty to sixty if it's in month one, thirty to forty in month two, and under ten percent if it's in month three. That's why the 2024 consensus shortened blanking from ninety days to eight weeks.
+A: And PFA changes the picture.
+B: Less inflammation, more apoptosis, preserved tissue. In Single Shot Champion, early recurrences on loop recorders were thirty-eight percent with PFA versus fifty-eight with cryo, and AF burden during blanking was lower, about three versus five and a half percent, with no difference afterwards. Pooling two studies of six hundred and thirty-one PFA patients: twenty-two percent had an early recurrence. Late freedom was seventy-nine percent without one, twenty-five percent with one. By month: fifty-nine percent if month one, twenty-nine if month two, about ten if month three.
+A: So should we shorten or drop blanking for PFA?
+B: Some authors propose one month, or none. The chapter's position: keep the eight-week blanking period for now, because about thirty percent of month-two recurrences still turn out to be transient, and because different endpoints for PFA and thermal ablation would make comparison impossible. But treat recurrences in month two, and especially month three, as red flags that deserve closer monitoring.
+A: And the bigger shift: burden versus the thirty-second rule.
+B: The traditional failure definition is any atrial arrhythmia of thirty seconds or more after blanking. That's arbitrary and correlates poorly with what patients and health systems care about. AF burden, the percentage of monitored time spent in AF, and the longest episode track much better with symptoms, quality of life, healthcare use, heart failure, stroke, and death.
+A: The thresholds.
+B: From Circa Dose: a burden over point one percent, or a longest episode over one hour, predicted more healthcare use. Quality of life only got meaningfully worse above five percent burden or twenty-four hours.
+A: And in PFA trials.
+B: In Advantage phase two, persistent AF with loop recorders, healthcare use jumped about elevenfold when burden exceeded point one percent, and about tenfold when the longest episode exceeded an hour. Success was fifty-one percent by the thirty-second rule, but seventy-two percent by the point-one-percent burden rule, and ninety-four percent had no episode longer than twenty-four hours. In Advent, a burden under point one percent went with the lowest healthcare use and best quality of life, and was achieved more often with PFA.
+A: Their recommendation.
+B: Use burden as at least a co-primary endpoint when monitoring is continuous, but keep traditional endpoints for comparability.
+A: Finally, patient-reported outcomes.
+B: Sedation: PFA can be done under general anaesthesia, deep sedation, or in selected cases conscious sedation, especially with focal catheters. Deep sedation protocols using propofol, midazolam, fentanyl, and ketamine have shown full acute success with no airway events in one cohort. The randomized Cooperative PFA trial found remimazolam plus ketamine had fewer oxygen and blood pressure problems than general anaesthesia or propofol-opioid sedation. One honest caveat: PFA generally needs more analgesia and sedation than thermal ablation, because of muscle stimulation.
+A: Recovery.
+B: Less chest pain and less painful swallowing afterwards than RF or cryo. Same-day discharge: in one study, eighty percent after PFA versus fifty-eight percent after RF, with fewer readmissions at thirty days, although that's observational and driven partly by operator confidence. The typical course: self-care by day one or two, light activity or return to work by days three to five, and peak quality-of-life improvement at about three months.
+A: Quality of life.
+B: AF-specific questionnaire scores and general quality-of-life scores improve by three months and stay improved at a year. The gains look similar to successful thermal ablation, so they may reflect rhythm control rather than anything unique to PFA. Satisfaction is high, driven by short procedures, quick recovery, and low symptom burden.
+A: I want to go back to the three paroxysmal trials for a minute, because how they measured success explains a lot of the differences in their numbers.
+B: Good idea. Advent used a composite endpoint. Failure included not achieving isolation in the first place, any documented atrial arrhythmia of thirty seconds or more after a three-month blanking period, needing antiarrhythmic drugs or cardioversion after blanking, amiodarone at any time, or a repeat ablation. Monitoring was intermittent: weekly transtelephonic recordings from three to twelve months, symptom-driven recordings, ECGs at three, six, and twelve months, and seventy-two-hour Holters at six and twelve months.
+A: So a fairly traditional design.
+B: Yes, and that gave about seventy-three percent success in both arms. Single Shot Champion used continuous monitoring with implantable cardiac monitors, and counted the first recurrence of any atrial arrhythmia of thirty seconds or more from day ninety-one to day three sixty-five. With a monitor recording every heartbeat, you catch far more brief episodes, which is why its absolute success rates, about sixty-three and forty-nine percent, look lower than Advent's.
+A: And Beat Parox AF.
+B: Single-procedure success at twelve months, defined as no atrial arrhythmia of thirty seconds or more after a two-month blanking period, no restart of class one or three drugs, and no repeat ablation. Monitoring included in-person visits at two, six, and twelve months plus weekly self-recorded single-lead ECGs on a handheld device and symptom-driven recordings. About seventy-seven percent in both arms.
+A: So the lesson is that you can't compare seventy-three, sixty-three, and seventy-seven as if they were the same measurement.
+B: Exactly. And that's the heart of the authors' argument for burden. A patient who has a single forty-second episode at month eight counts as a failure under all three definitions, yet that patient's life may be transformed.
+A: The safety endpoints also differed.
+B: Advent counted pre-specified device- and procedure-related serious adverse events within a week, plus oesophageal fistula and PV stenosis whenever they occurred. Single Shot used a composite including tamponade needing drainage, phrenic palsy lasting more than a day, serious vascular complications, stroke or TIA, fistula, or death within thirty days. Beat Parox used a composite of at least one adverse event per patient. So again, compare with care.
+A: The chapter also showed a safety index based on a proposed EHRA complication score.
+B: Yes, a scoring approach where a perfect safety record scores a hundred, and in all three trials the PFA arms scored slightly higher than the thermal arms. It's a way of folding different complications into one comparable number, which may become more common in future reporting.
+A: Let's talk about the persistent AF table the same way.
+B: Sphere Per AF was randomized against contact-force RF, with a composite efficacy endpoint and continuous or near-continuous monitoring. The Advantage studies were single arm with loop recorders. Avant Guard compared ablation with drugs as first-line therapy. These are different questions: non-inferiority to RF, feasibility of a lesion set, and superiority over drugs. None of them answers whether PVI-plus beats PVI-only.
+A: And that's the question everyone actually wants answered.
+B: Which is why the ongoing randomized trials matter so much. Until they report, adding lesions beyond the veins in persistent AF is a judgement call, best made with mapping and with proof of block.
+A: One last point on durability numbers: first-in-human versus real-world.
+B: First-in-human studies often had mandatory remapping in everyone, or in a subset, at about seventy-five to ninety days, and many included workflow optimization during the study. Real-world redo registries only remap patients who came back with recurrence. So the ninety-plus percent versus seventy-one percent difference partly reflects who gets remapped, not just how good the lesions are.
+A: Which is why the propensity-matched comparison is useful.
+B: Right. Among patients who needed a repeat procedure after a first ablation, veins treated with PFA were durably isolated about eighty-one percent of the time, versus seventy-three after cryo and sixty-five after RF. That comparison holds the selection problem roughly constant and still favours PFA.
+A: Before we recap, let's translate this chapter into decisions. Nora, start with patient selection for paroxysmal AF.
+B: The randomized trials say PFA matches thermal efficacy and is faster, with fewer of the dreaded complications. So for a typical paroxysmal AF patient getting PVI, PFA is a very reasonable default, and that's how most labs are using it now. The places where you might still choose thermal energy are specific anatomy, a need for specific lesions near coronaries, or operator experience with a platform.
+A: And the conversation with patients about success rates.
+B: This chapter gives you a better script. Instead of saying seventy-five to eighty-five percent will never have another episode, you can say: most people have a large and lasting reduction in AF, a substantial minority will have some recurrence, and a small number will need a second procedure. And when we use continuous monitors, we detect more short episodes, which is why the numbers in some trials look lower.
+A: Persistent AF.
+B: Start with PVI, as the guidelines do. Think about adding the posterior wall in long-standing persistent AF, extensive low voltage, or redo cases, recognizing that this is a centre-level judgement and not yet supported by randomized evidence. Be cautious with mitral isthmus lines using a PVI catheter: if you create a line, you need to prove and maintain block, or you risk creating peri-mitral flutter. Have a plan for adjuncts, like the coronary sinus or vein of Marshall ethanol.
+A: The Avant Guard result is interesting for program strategy.
+B: It is. First-line ablation with PVI plus posterior wall ablation beat antiarrhythmic drugs in persistent AF, roughly fifty-six versus thirty percent. Combined with the 2024 guideline's two-b recommendation for first-line ablation, that strengthens the case for offering ablation earlier in persistent AF, in a shared decision.
+A: Now redo strategy, using the durability data.
+B: Given per-vein durability of ninety percent or more in the best data, many redo patients will have isolated veins. So in a redo, map first. If the veins are reconnected, re-isolate and think about why: contact, carina coverage, catheter positioning. If they're isolated, you're dealing with non-PV mechanisms, and that's where posterior wall, lines, and mapping-guided approaches come in.
+A: The blanking period has real clinic implications.
+B: Three practical points. One: keep the eight-week blanking period for decisions about repeat ablation, as the consensus says. Two: treat a recurrence in month two, and especially month three, as a strong predictor of later failure. Those patients deserve closer monitoring and an earlier conversation about next steps. Three: an early recurrence in month one after PFA is less predictive, and about half of those patients do well.
+A: And burden.
+B: If you have continuous monitoring, an implantable loop recorder or a device, start reporting AF burden and longest episode to patients and in your outcomes. A burden under point one percent and no episode over an hour is associated with low healthcare use and good quality of life. That's a more meaningful definition of success than any thirty-second episode.
+A: Let's talk about the patient experience and same-day discharge.
+B: The chapter supports same-day discharge after PFA for appropriately selected patients, and one comparison showed eighty percent same-day discharge with PFA versus fifty-eight with RF, with fewer readmissions. The key ingredients are a reliable sedation pathway, vascular closure or a short bedrest plan, clear discharge criteria, and a structured follow-up call. For patients who had coronary-adjacent lesions or spasm, extend observation, as we discussed last episode.
+A: Sedation.
+B: Most PFA needs deep sedation or general anaesthesia because of muscle stimulation. Deep sedation run by a trained team works well and avoids an anaesthesiologist for every case in some systems. The Cooperative PFA trial suggests remimazolam with ketamine may cause fewer oxygen and blood pressure problems than general anaesthesia or propofol-based sedation. In the US, general anaesthesia remains common, and in that setting the efficiency gains come mostly from shorter procedures.
+A: And for program planning, the efficiency data matter.
+B: Procedure times in the trials were roughly twenty to forty minutes shorter than thermal ablation, and post-ablation waiting periods can be dropped. That translates into more cases per lab day, which matters for access and for lab staffing.
+A: Let's take a few listener questions. First: should I still do a waiting period and adenosine after PFA?
+B: The chapter says waiting periods can be omitted without compromising acute endpoints, because stunning makes acute testing less informative. Acute isolation remains required, but a long wait doesn't add much.
+A: Second: is the posterior wall worth isolating in every persistent AF patient?
+B: Not per current guidelines. It's feasible and reasonably durable with PFA, but whether it improves outcomes over PVI alone is the question several ongoing randomized trials, including the persistent AF cohort of Beat AF, are designed to answer.
+A: Third: if a patient has a month-one recurrence after PFA, should I change their drugs?
+B: The chapter doesn't prescribe that, but its data say a month-one recurrence is often transient. Many clinicians would treat symptoms and continue to monitor rather than escalate immediately, while paying closer attention if recurrences continue into months two and three.
+A: Fourth: does PFA change anticoagulation after ablation?
+B: No. The chapter is clear that long-term anticoagulation still follows the stroke risk score, regardless of rhythm outcome. We'll hear more nuance in the next episode, from the trials of stopping anticoagulation after successful ablation.
+A: Fifth: how should we compare our results with published series?
+B: Match the definitions. Are you counting any thirty-second episode, or burden? Intermittent or continuous monitoring? Blanking of eight weeks or three months? Antiarrhythmic drugs allowed or not? Without matching those, comparisons mislead.
+A: A quick rapid-fire round of numbers from this chapter. Advent.
+B: Seventy-three versus seventy-one percent, PFA versus thermal, non-inferior, about a hundred and six versus a hundred and twenty-three minutes.
+A: Beat Parox AF.
+B: Seventy-seven versus seventy-eight percent, PFA versus RF, fifty-nine versus ninety-eight minutes, and eleven percent PV stenosis after RF.
+A: Per-vein durability benchmarks for RF and cryo.
+B: Seventy-one and seventy-nine percent; PFA ninety or more in first-in-human studies.
+A: Patients with all veins durably isolated.
+B: About eighty-two percent PFA, fifty-four RF, forty-nine cryo, in the meta-analysis.
+A: Late freedom from recurrence by month of early recurrence after PFA.
+B: Fifty-nine percent if month one, twenty-nine if month two, about ten if month three, and seventy-nine with no early recurrence.
+A: Burden thresholds from Circa Dose.
+B: Over point one percent, or an episode over one hour, for healthcare use; over five percent or twenty-four hours for quality of life.
+A: Same-day discharge.
+B: Eighty versus fifty-eight percent, PFA versus RF, in one prospective comparison.
+A: Let's recap episode five.
+B: One: in paroxysmal AF, PFA matches thermal efficacy in three randomized trials, with shorter procedures and fewer serious complications, and RF still carries a real PV stenosis risk.
+A: Two: in persistent AF, PFA gets roughly sixty to seventy-five percent at a year. PVI remains the guideline-endorsed foundation, posterior wall isolation is reasonably durable, but mitral and other extra-PV lines with PVI catheters are not.
+B: Three: PV durability is PFA's strongest advantage, about twenty points better than thermal per vein.
+A: Four: keep the eight-week blanking period for now, but take month-two and month-three recurrences seriously.
+B: And five: AF burden and longest-episode duration are better measures of success than any thirty-second episode.
+A: Next time, our final episode: combining PFA with left atrial appendage closure, and where the field is going, including the ventricle.
+B: Thanks for listening to Rhythm Rounds.

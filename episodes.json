@@ -1,6 +1,38 @@
-[{"file":"pfa-01-biophysics-engineering.mp3","title":"PFA 1: Biophysics and engineering","description":"How electroporation kills cells, the stunned rim, field versus voltage, waveforms and catheter design. Europace 2026 PFA supplement, chapters 1 and 2.","date":"2026-12-14"},
-{"file":"pfa-02-tissue-nerves-conduction.mp3","title":"PFA 2: Tissue, nerves and the conduction system","description":"Preferential myocardial ablation, scar and fat, lesion healing, phrenic and vagal effects, and the conduction system. Chapter 3.","date":"2026-12-14"},
-{"file":"pfa-03-controlling-lesions.mp3","title":"PFA 3: Controlling lesion formation","description":"Dose structure, contact, imaging, stacking and overlap, and why real-time durability markers are still missing. Chapter 4.","date":"2026-12-14"},
-{"file":"pfa-04-safety.mp3","title":"PFA 4: The new safety profile","description":"Coronary spasm, haemolysis, silent cerebral lesions, device interactions, and practical protocols. Chapter 5.","date":"2026-12-14"},
-{"file":"pfa-05-paroxysmal-persistent-af.mp3","title":"PFA 5: Paroxysmal and persistent AF","description":"Randomized trials, persistent AF lesion sets, durability, blanking, AF burden and patient-reported outcomes. Chapter 6.","date":"2026-12-14"},
-{"file":"pfa-06-laac-future.mp3","title":"PFA 6: Appendage closure and the future","description":"Combining PFA with LAAC, new waveforms and catheters, ventricular PFA, and standardization. Chapters 7 and 8.","date":"2026-12-14"}]
+[
+{
+"file": "pfa-01-biophysics-engineering.mp3",
+"title": "PFA 1: Biophysics and engineering",
+"description": "How electroporation kills cells, the stunned rim, field versus voltage, waveforms and catheter design. Europace 2026 PFA supplement, chapters 1 and 2.",
+"date": "2026-12-14"
+},
+{
+"file": "pfa-02-tissue-nerves-conduction.mp3",
+"title": "PFA 2: Tissue, nerves and the conduction system",
+"description": "Preferential myocardial ablation, scar and fat, lesion healing, phrenic and vagal effects, and the conduction system. Chapter 3.",
+"date": "2026-12-14"
+},
+{
+"file": "pfa-03-controlling-lesions.mp3",
+"title": "PFA 3: Controlling lesion formation",
+"description": "Dose structure, contact, imaging, stacking and overlap, and why real-time durability markers are still missing. Chapter 4.",
+"date": "2026-12-14"
+},
+{
+"file": "pfa-04-safety.mp3",
+"title": "PFA 4: The new safety profile",
+"description": "Coronary spasm, haemolysis, silent cerebral lesions, device interactions, and practical protocols. Chapter 5.",
+"date": "2026-12-14"
+},
+{
+"file": "pfa-05-paroxysmal-persistent-af.mp3",
+"title": "PFA 5: Paroxysmal and persistent AF",
+"description": "Randomized trials, persistent AF lesion sets, durability, blanking, AF burden and patient-reported outcomes. Chapter 6.",
+"date": "2026-12-14"
+},
+{
+"file": "pfa-06-laac-future.mp3",
+"title": "PFA 6: Appendage closure and the future",
+"description": "Combining PFA with LAAC, new waveforms and catheters, ventricular PFA, and standardization. Chapters 7 and 8.",
+"date": "2026-12-14"
+}
+]

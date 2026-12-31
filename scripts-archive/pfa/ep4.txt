@@ -1,0 +1,139 @@
+# Episode 4: The new safety profile: coronary spasm, haemolysis, silent brain lesions and devices
+A: Welcome back to Rhythm Rounds. I'm Ben.
+B: I'm Nora. Episode four of our pulsed field ablation series, from the 2026 Europace supplement. Today is chapter five, on safety and clinical monitoring.
+A: The one-sentence version of this chapter: PFA has nearly eliminated the complications we used to fear most with thermal ablation, but it has introduced a new set of its own that come from putting very strong electric fields into the body.
+B: Let's start with the good news, because it's dramatic. Atrio-oesophageal fistula, pulmonary vein stenosis, and permanent phrenic nerve palsy have all become rare to vanishing.
+A: Give us the numbers from their comparison figure.
+B: Permanent phrenic palsy: about point four percent with RF, with point one percent chronic. With cryoballoon, about five percent acutely and one point three percent chronic. With PFA, less than one in ten thousand, rare case reports. Atrio-oesophageal fistula: about point zero four percent with RF, point zero zero one five percent with cryo, and with PFA, zero in more than seventeen thousand cases in the Manifest seventeen K registry, and the authors say estimates now run up to half a million procedures without a reported case.
+A: And PV stenosis.
+B: Moderate or severe stenosis, about four percent and point seven percent with RF, and similar with cryo. With high-power short-duration RF the risk goes up further, about eleven percent versus point three percent with conventional RF in one series. With PFA it's negligible, with only isolated reports.
+A: That's why people now ablate the posterior wall with PFA without temperature probes or moving the oesophagus around.
+B: Exactly. Now the new list. Coronary spasm, haemolysis, silent cerebral lesions, and interactions with implanted devices.
+A: Coronary spasm first, because it's the signature PFA complication.
+B: The first report was in 2021, during mitral isthmus ablation. Since then, as people have done more extensive lesion sets, more cases have appeared. And it challenged the idea that PFA only affects myocardium.
+A: What's the mechanism?
+B: The same vascular response to electroporation that's been described for years in skeletal muscle and other organs. Nerve-triggered contraction of the smooth muscle in the vessel wall, temporary pores in the endothelium, which is the vessel lining, and a shift toward constriction, with less nitric oxide, the main relaxing signal, and more endothelin-one, a potent constrictor. Haemolysis may add to it, because free haemoglobin mops up nitric oxide.
+A: And there's a recent study that gave us coronary-specific detail.
+B: Combining angiography and histology, it found three things. Spasm depends on peak voltage, not cumulative dose. Maximal constriction takes about five minutes to develop. And it comes with endothelial disruption. Simulations show a clear relationship with distance from the electrode.
+A: Two patterns.
+B: Proximity-related spasm happens when you ablate in the AV groove, mainly the cavotricuspid isthmus, near the right coronary, or the mitral isthmus, near the circumflex. When you look angiographically during CTI ablation near the artery, spasm shows up in essentially a hundred percent of cases, though most of it is subclinical. It was also seen in thirty-one percent of patients during focal ventricular PFA with a solid-tip catheter.
+A: And the diffuse pattern.
+B: Spasm in coronaries far from the ablation site. Much rarer, unpredictable, possibly more likely in patients with Prinzmetal angina, coronary disease, heart failure, or certain ethnic backgrounds, but that's not established.
+A: How common clinically?
+B: In the Manifest surveys, coronary spasm was reported in point one four percent of seventeen thousand six hundred and forty-two patients, and point one percent of nearly forty-two thousand. In Manifest US, proximity-related spasm was about point zero seven percent and diffuse spasm point zero two four percent, ten cases. Most occurred during the procedure, with ST elevation lasting two to thirty minutes, and in seventy-seven percent the ST elevation was in the inferior leads. These are almost certainly underestimates because subclinical spasm isn't detected.
+A: And the delayed cases are the ones that worry people.
+B: At least seventeen reported. Median onset about sixteen to twenty minutes after the last application, but ranging up to about five hours. Some with ventricular fibrillation, asystole, or cardiogenic shock. In one series, delayed ischaemia, malignant arrhythmia, or sudden death occurred in point one six percent, eleven of six thousand seven hundred and twenty-one procedures. There's one case of plaque rupture and myocardial infarction after PFA near the right coronary.
+A: Does it leave lasting damage?
+B: In animals, histology at four to eight weeks showed intimal thickening and fibrosis of the vessel's middle layer, without visible narrowing on angiography. In people, thirty patients who had spasm showed no angiographic narrowing at about eleven months. But optical coherence tomography in nineteen patients after pentaspline CTI ablation showed about ten percent average lumen narrowing at three months, which hadn't progressed at nineteen months.
+A: And RF?
+B: RF causes the same kind of intimal thickening, and in one study more of it. So mild coronary injury isn't unique to PFA. It also happened with both bipolar and monopolar PFA.
+A: Is there a safe distance?
+B: Not a universal one. RF had the old rule of thumb of five millimetres. For PFA it depends on waveform, catheter, configuration, and dose. One preclinical linear bipolar catheter affected arteries within six and a half millimetres. Treat any distance as platform-specific.
+A: Prevention, which is where this gets practical.
+B: First, when you need to ablate right next to a major coronary, consider thermal energy, RF or a dual-energy catheter, until better platform-specific data exist. Second, if you use PFA, give nitroglycerin first.
+A: The protocol.
+B: From the Advantage phase two study of CTI ablation with a focal PFA catheter: a three-milligram IV bolus one minute before the first application, then two milligrams every two minutes until the lesion set is done, with phenylephrine available to support blood pressure. In a hundred and forty-one patients, the protocol was completed in ninety-nine percent, with no ST changes or ventricular fibrillation. Average total dose was about four milligrams, and more than half needed only the first three-milligram bolus.
+A: But nitroglycerin isn't foolproof.
+B: No. It's short-acting, so you need to re-dose on time, and spasm has still occurred despite nitrates. Also, don't stop nitrates or calcium channel blockers before the procedure in patients with known spasm. Be ready to escalate quickly: emergency angiography, intracoronary nitrates, PCI for plaque rupture, even temporary mechanical support. And there's no evidence-based guidance yet on how long to monitor afterwards, or whether to give oral nitrates.
+A: Now haemolysis.
+B: This is irreversible electroporation of red blood cells passing near the electrodes. Red cells are small, so their threshold is higher than a cardiomyocyte's, but right at the catheter the field is intense enough to break them. The cells swell and rupture and release free haemoglobin and an enzyme called LDH.
+A: The lab fingerprint.
+B: Three things. LDH goes up, though that's not specific since damaged heart muscle releases it too. Plasma free haemoglobin goes up three- to five-fold, which is the most specific marker. And haptoglobin, the protein that binds free haemoglobin, gets used up and falls, often below point zero four grams per litre.
+A: How common?
+B: Biochemically, more than ninety percent of procedures. Dark urine, haemoglobinuria, in ten to twenty percent, clearing within one to two days. Kidney injury is rare. In Manifest seventeen K, five patients, about point zero three percent, needed temporary dialysis, all after very high numbers of applications, and all recovered completely.
+A: And the thresholds for the pentaspline.
+B: Significant haemolysis typically beyond fifty to seventy applications, and higher kidney risk beyond a hundred. But those numbers don't transfer to other systems.
+A: Because catheter design matters a lot here.
+B: A lot. Multi-spline single-shot designs produce more haemolysis than focal or balloon-in-basket designs, where the electrodes are more shielded from blood. In a prospective comparison, lab-defined severe haemolysis occurred in thirty-seven percent with the pentaspline, twenty-six percent with a circular array, and about fifteen percent with the lattice-tip catheter, all without clinically significant kidney problems. Poor contact also increases haemolysis, because more current goes through blood.
+A: Who's at risk?
+B: Patients with kidney disease, heart failure that limits how much fluid you can give, blood disorders, extensive posterior wall or extra-PV ablation, and using two PFA catheters in one case, because the doses add up.
+A: Prevention.
+B: Good contact, using impedance indicators or Ice. Avoid unnecessary or overlapping applications. And hydrate: at least two litres of isotonic saline nearly eliminated kidney complications in reported experience. There's experimental work showing a gadolinium compound may stiffen red cell membranes and reduce haemolysis, but that's not clinical. Check baseline kidney function in everyone, and creatinine and urinalysis afterwards in high-risk patients.
+A: Silent cerebral events.
+B: Clinically obvious stroke after left atrial ablation is under one percent. But MRI-detected silent lesions show up in up to fourteen percent after RF and about nine percent in PFA trials. Those numbers swing with how the MRI is done: timing, magnet strength, whether there's a baseline scan, anticoagulation, the extent of ablation, catheter exchanges, sheath handling.
+A: Where do they come from?
+B: Gas bubbles from electrolysis or boiling, possibly solid particles, air entering during sheath and catheter exchanges, and inadequate anticoagulation. And possibly post-ablation atrial stunning, the atrium contracting less for a while, causing stasis. MRI can't tell gas from clot.
+A: And the comparative data are mixed.
+B: The Advent neurological sub-study and a network meta-analysis showed no excess with PFA. But a real-world registry called Embol AF, and a small randomized MRI study, twelve point nine percent with PFA versus six and a half percent with RF, not statistically significant, suggest the burden may be higher than first thought. And transcranial Doppler found emboli clustered during pentaspline delivery, especially in the basket shape and with overcurrent errors.
+A: So prevention is mostly good technique.
+B: Strict anticoagulation, minimal catheter exchanges, careful sheath management, and awareness that catheter choice may matter.
+A: Implanted devices.
+B: Monopolar systems spread the field more widely, so in theory they carry more risk, though the highest fields are still right at the catheter. Permanent ICD damage has been reported with a large-focal monopolar system delivering near the SVC coil, two cases. In contrast, an ex vivo test of forty-four devices with nearly two thousand bipolar pentaspline applications showed no damage. And the Disrupt AF registry, three hundred and ninety-four patients with devices treated with bipolar systems, showed no device complications, though nobody recorded how close the catheter got to the leads.
+A: Other hazards?
+B: Oversensing, pacing inhibition, tissue injury around the leads, inducing arrhythmias, arcing, and lead dislodgement.
+A: Practical steps.
+B: Interrogate the device before and after. In pacemaker-dependent patients, consider asynchronous pacing during delivery. Suspend ICD therapies. Monitor rhythm and haemodynamics continuously. Avoid catheter contact with leads entirely, and be extra careful as PFA moves into the SVC and right ventricle. Leadless pacemakers are not well studied.
+A: And left atrial appendage occlusion devices.
+B: An in vitro study found arcing when PFA was delivered within zero to one millimetre of a non-endothelialized occluder, with both monopolar and bipolar systems, and none at about three millimetres. That's a bench finding, not a validated clinical threshold. In combined procedures, operators usually ablate before implanting the device, partly for this reason.
+A: The phrenic nerve gets a nuanced update in this chapter.
+B: Routinely monitored, it looks extremely safe: Manifest seventeen K had point zero six percent transient dysfunction and no permanent palsy. But a recent series using sequential compound motor action potential monitoring, a sensitive nerve recording, found acute phrenic dysfunction in forty percent of patients, incomplete recovery at discharge in about a quarter of those, and one persistent case at three months. That may just reflect a very sensitive test detecting subclinical effects, but it argues for continued vigilance. Some catheter shapes may stretch the vein toward the nerve, like a cryoballoon can.
+A: And troponin.
+B: Troponin, myoglobin, and CK-MB peak two to four times higher after PFA than after thermal ablation. But inflammatory markers like CRP and white count rise similarly or less, and some data show cryo raises them more. So more myocardial injury on the labs doesn't mean more systemic inflammation.
+A: The chapter ends with a safety checklist. Let's walk it.
+B: Coronary spasm: watch for ST elevation, ventricular arrhythmias, hypotension. Prevent with nitroglycerin when indicated, knowledge of the coronary anatomy, and alternative energy in high-risk spots. Monitor ECG and consider longer observation in selected high-risk cases. Evidence level moderate.
+A: Haemolysis and kidney injury.
+B: Watch for dark urine and very high biomarkers. Prevent with hydration, fewer applications, and good contact. Check creatinine and urinalysis in high-risk patients. Evidence moderate.
+A: Silent cerebral lesions.
+B: Usually no immediate signs. Prevent with anticoagulation, sheath care, and fewer exchanges. Evidence low to moderate.
+A: Phrenic dysfunction.
+B: Watch diaphragm capture and motion, know the nerve's course near the right veins and SVC. Evidence low to moderate.
+A: Devices.
+B: Interrogate before and after, avoid lead contact. Evidence low. And LAAO devices: avoid direct proximity. Evidence low.
+A: And the closing caveat, which runs through the whole supplement.
+B: These events vary with waveform, catheter design, polarity, lesion location, and workflow. Safety observations from one platform shouldn't be applied to all current or future systems.
+A: Before we recap, let's make this chapter operational. If you're running a PFA program, what goes into your protocols? Let's go domain by domain.
+B: Start with coronary spasm, because it's the one that can turn a routine case into an emergency. I'd write three things into the protocol. One: any planned ablation in the AV groove, the cavotricuspid isthmus or the mitral isthmus, triggers a coronary plan. Know where the right coronary and circumflex run, from prior imaging if available.
+A: Two.
+B: A standing nitroglycerin order for those lesion sets, modelled on the Advantage phase two protocol: three milligrams IV one minute before the first application, then two milligrams every two minutes until the line is done, with phenylephrine ready for blood pressure. The anaesthesia team needs to know this in advance, because three milligrams of IV nitroglycerin will drop the pressure.
+A: Three.
+B: A recognition and escalation pathway. ST elevation, especially inferior, ventricular arrhythmia, or unexplained hypotension during or after a CTI or mitral line is spasm until proven otherwise. Give more nitroglycerin, and have a pathway to the cath lab for intracoronary nitrates and angiography. And in the recovery area, nurses should know that delayed spasm, though rare, has been reported from minutes to several hours after the last application.
+A: What about the choice of energy for the CTI?
+B: The chapter says that when you must ablate right next to a major coronary, thermal energy is a reasonable choice until platform-specific safety data mature. Some operators will still use PFA at the CTI with nitroglycerin prophylaxis, and the Advantage data support that approach with that protocol. Either way, it should be a deliberate decision.
+A: And patients with a history of vasospasm?
+B: Don't hold their nitrates or calcium channel blockers before the procedure. And it's worth thinking about whether PFA near the coronaries is the right choice for them at all.
+A: Haemolysis next.
+B: Protocol items. One: baseline creatinine for everyone. Two: a hydration plan, with at least two litres of isotonic saline for patients who can tolerate it, adjusted for heart failure. Three: an application budget, platform-specific. For the pentaspline, the chapter cites significant haemolysis beyond fifty to seventy applications and higher kidney risk beyond a hundred. Four: extra caution when you add a second PFA catheter, because the doses add up. Five: if a patient has dark urine afterwards, check creatinine, and consider LDH, free haemoglobin, and haptoglobin.
+A: And how should we talk to patients about dark urine?
+B: It's worth telling them in advance that their urine may look dark for a day or two in some cases, that it usually resolves, and that they should drink fluids and call if it persists or they're producing less urine. Ten to twenty percent of patients see some haemoglobinuria.
+A: Silent cerebral lesions.
+B: This is mostly about disciplined technique. Therapeutic anticoagulation before transseptal puncture and throughout. Careful sheath flushing and de-airing. Minimize catheter exchanges. And be aware that some catheter configurations and overcurrent errors were associated with more embolic signals in one transcranial Doppler study. It's not a reason to avoid PFA, but it's a reason not to be casual.
+A: Device patients.
+B: A standard checklist. Interrogate before the case. If they're pacemaker dependent, program asynchronous pacing during delivery. Suspend ICD therapies, with external defibrillation pads on. Keep the ablation catheter away from leads, especially near the SVC coil and in the right ventricle. Interrogate again afterwards. And know whether your PFA system is bipolar or monopolar, because the reported permanent device damage came from a large-focal monopolar system.
+A: Appendage occluders.
+B: If the patient already has one, plan ablation near the ridge and left veins carefully and keep a few millimetres away from the device. If you're doing a combined procedure, most operators ablate first. We'll come back to that in the last episode.
+A: And phrenic monitoring.
+B: For right-sided veins and the SVC, watch diaphragm capture during applications. Loss of capture or reduced motion is the signal to stop and reassess. Permanent injury is very rare, but the sensitive nerve-recording study showed more acute dysfunction than we assumed, so I wouldn't drop vigilance.
+A: Let me ask the comparative question. If a patient asks whether PFA is safer than the older techniques, what's the honest answer?
+B: For the complications patients fear most, yes, clearly. Oesophageal fistula and PV stenosis have essentially disappeared, and permanent phrenic palsy is extremely rare. The overall rate of major complications in trials is low, roughly one to three percent. What's different is a set of new, usually manageable effects: coronary spasm in specific locations, mild breakdown of red blood cells, and questions about silent brain lesions that are still being studied.
+A: And the troponin finding often confuses people. Explain it again.
+B: PFA causes two to four times higher troponin and CK-MB than thermal ablation, because it kills myocardium efficiently and uniformly. That's the intended injury, not collateral damage. And inflammatory markers are similar or lower. So a high troponin after PFA, without symptoms or ECG changes, isn't by itself a complication.
+A: One more angle: how should a program audit safety?
+B: Track the platform-specific events the chapter highlights: coronary spasm and whether nitroglycerin was given; application counts and any kidney injury or haemoglobinuria; device interrogation results; phrenic events; and neurological events. Compare against published rates for your platform, not PFA in general. That's how you'd catch a workflow problem early.
+A: And for our listeners who sit on credentialing or quality committees, there's a broader point here.
+B: The safety profile is platform-dependent, so privileging and protocols should be too. Training on one PFA system doesn't automatically transfer to another, especially between bipolar and monopolar, or between single-shot and large-focal catheters.
+A: Last practical question: post-procedure monitoring after a coronary-adjacent lesion set. How long?
+B: There's no evidence-based answer yet. The reported delayed spasms had a median of about sixteen to twenty minutes but ranged up to roughly five hours, and sudden deaths have been reported within the first month, though causality isn't established. A reasonable local policy is to monitor patients who had CTI or mitral lines, or who had spasm during the case, for longer before same-day discharge, and to make sure nurses know what to look for.
+A: That's a good example of where local judgement fills a gap the evidence hasn't closed yet.
+B: Exactly. And it's an area where we'll likely see guidance evolve quickly as registries mature.
+A: Let's take a few questions we imagine listeners might ask. First: is coronary spasm a reason to avoid PFA for typical flutter?
+B: Not necessarily, but it's a reason to be deliberate. Spasm of the right coronary is essentially universal on angiography when you deliver PFA near it at the CTI, though mostly subclinical. With a nitroglycerin protocol, the Advantage phase two experience had no ST changes or ventricular fibrillation in a hundred and forty-one patients. RF at the CTI has a thirty-year safety record. So if a patient is having a PVI and you're adding a CTI line, PFA with prophylaxis is reasonable; if it's an isolated flutter ablation, RF remains a very good option.
+A: Second question: does the mild coronary narrowing seen on OCT matter long term?
+B: We don't know. About ten percent lumen narrowing at three months, not progressing at nineteen months, and no ischaemic events reported. RF causes similar intimal changes. The open question is whether it matters in patients who already have coronary disease or endothelial dysfunction. That's a reasonable thing to keep in mind when planning CTI or mitral lines in someone with known disease near those segments.
+A: Third: are silent brain lesions a reason to choose one catheter over another?
+B: The data are too mixed to say that firmly. One transcranial Doppler study linked embolic signals to a particular configuration and to overcurrent errors, and comparative MRI data range from no difference to a numerical increase with PFA. What's consistent across modalities is that anticoagulation, sheath handling, and fewer catheter exchanges matter. If a platform requires multiple catheter exchanges for your typical lesion set, that's worth weighing.
+A: Fourth: should every PFA patient get kidney labs afterwards?
+B: The chapter suggests baseline renal function for everyone and post-procedure creatinine and urinalysis for high-risk patients, meaning kidney disease, high application counts, two catheters, or heart failure limiting fluids. Routine labs for every low-risk PVI patient aren't required by the evidence.
+A: Fifth, from a device clinic nurse: what should I do differently for PFA patients?
+B: Expect to be involved before and after. Pre-procedure interrogation and programming, especially asynchronous pacing for dependent patients and suspending ICD therapies, and post-procedure interrogation to confirm normal function. Ask which PFA system was used, because risk differs between bipolar and monopolar systems. And flag leadless pacemakers, where data are thin.
+A: Sixth: is there any situation where PFA is clearly the safer choice?
+B: The posterior left atrial wall near the oesophagus is the clearest one. Oesophageal fistula has essentially disappeared with PFA. The pulmonary veins themselves are another, given PV stenosis rates with RF in some series. And for patients with prior phrenic palsy from cryo, the risk of permanent phrenic injury with PFA is extremely low, though not zero.
+A: And the flip side: a situation where PFA deserves extra caution?
+B: Ablation immediately next to a major coronary artery, patients with significant coronary disease or known vasospasm, patients with tenuous kidney function who need extensive ablation, and patients with devices where the catheter will work close to leads. None are absolute contraindications in the chapter, but each deserves a plan.
+A: Let's recap episode four.
+B: One: PFA has essentially eliminated oesophageal fistula and PV stenosis and made permanent phrenic palsy extremely rare.
+A: Two: coronary spasm is the signature new risk. It's near-universal when ablating next to a coronary, mostly subclinical, and preventable with a timed nitroglycerin protocol. Delayed spasm is rare but serious.
+B: Three: haemolysis is nearly universal and usually harmless. Kidney injury comes with very high application counts, poor contact, two catheters in one case, or dehydration. Hydrate and limit applications.
+A: Four: silent cerebral lesions are real, the comparative data are mixed, and technique matters most.
+B: Five: device interactions depend on the platform, with monopolar large-focal systems behind the reported device damage. Interrogate, reprogram, and keep away from leads.
+A: Next time, chapter six: what PFA actually achieves in paroxysmal and persistent AF, and why the way we measure success is changing.
+B: Thanks for listening to Rhythm Rounds.
