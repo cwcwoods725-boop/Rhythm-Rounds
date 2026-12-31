@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>Rhythm Rounds</title><link>https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/</link><language>en-us</language>
+<description>Private audio briefings on arrhythmia literature.</description>
+<itunes:author>Rhythm Rounds</itunes:author><itunes:block>Yes</itunes:block><itunes:explicit>false</itunes:explicit>
+<itunes:category text="Science"/><itunes:image href="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/cover.png"/>
+<item><title>PFA 2: Tissue, nerves and the conduction system</title><description>Preferential myocardial ablation, scar and fat, lesion healing, phrenic and vagal effects, and the conduction system. Chapter 3.</description>
+<enclosure url="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/episodes/pfa-02-tissue-nerves-conduction.mp3" length="13741414" type="audio/mpeg"/><guid isPermaLink="false">pfa-02-tissue-nerves-conduction.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 00:01:00 +0000</pubDate><itunes:duration>00:28:37</itunes:duration><itunes:episode>2</itunes:episode></item>
+<item><title>PFA 1: Biophysics and engineering</title><description>How electroporation kills cells, the stunned rim, field versus voltage, waveforms and catheter design. Europace 2026 PFA supplement, chapters 1 and 2.</description>
+<enclosure url="https://raw.githubusercontent.com/cwcwoods725-boop/Rhythm-Rounds/main/episodes/pfa-01-biophysics-engineering.mp3" length="13908056" type="audio/mpeg"/><guid isPermaLink="false">pfa-01-biophysics-engineering.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><itunes:duration>00:28:58</itunes:duration><itunes:episode>1</itunes:episode></item>
+</channel></rss>
